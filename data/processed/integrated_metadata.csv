@@ -1,0 +1,4 @@
+image_id,trial,plant,leaf,part,date,imaging_distance,integration_time,weather,file_path,file_exists,height,width,spectral_bands,data_type
+1797,4,065/I,2,G,2025-07-07,17.0,55,Cloudy 100%,../data/raw/1797.npz,True,512,512,204,float16
+1827,4,028/IV,2,2,2025-07-10,18.0,88,Cloudy 100%,../data/raw/1827.npz,True,512,512,204,float16
+1855,4,028/II,1,8,2025-07-14,20.0,40,Sunny 100%,../data/raw/1855.npz,True,512,512,204,float16
