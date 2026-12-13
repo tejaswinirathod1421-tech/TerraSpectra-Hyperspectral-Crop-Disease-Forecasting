@@ -1,0 +1,1001 @@
+image_id,rgb_group,rgb_path,trial,plant,leaf,part,date,imaging_distance,integration_time,weather
+1144,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1144.png,1,K/I,1,,2025-04-15,39.0,50,Sunny 100%
+1146,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1146.png,1,K/I,3,,2025-04-15,43.0,50,Sunny 100%
+1147,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1147.png,1,K/I,2,,2025-04-15,48.0,40,Sunny 100%
+1148,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1148.png,1,K/II,3,,2025-04-15,42.0,45,Sunny 100%
+1149,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1149.png,1,K/II,4,,2025-04-15,44.0,40,Sunny 100%
+1150,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1150.png,1,K/II,5,,2025-04-15,37.0,40,Sunny 100%
+1151,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1151.png,1,K/I,3,7,2025-04-18,24.0,25,Sunny 100%
+1152,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1152.png,1,K/I,3,3,2025-04-18,24.0,23,Sunny 100%
+1153,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1153.png,1,K/I,1,7,2025-04-18,26.0,20,Sunny 100%
+1154,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1154.png,1,K/I,2,8,2025-04-18,23.0,20,Sunny 100%
+1155,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1155.png,1,K/II,5,9,2025-04-18,22.0,25,Sunny 100%
+1156,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1156.png,1,K/II,5,7,2025-04-18,22.0,20,Sunny 100%
+1157,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1157.png,1,K/II,3,8,2025-04-18,32.0,25,Sunny 100%
+1158,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1158.png,1,K/II,4,7,2025-04-18,28.0,20,Sunny 100%
+1233,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1233.png,1,K/I,1,9,2025-04-28,32.0,15,Partly cloudy (80-90%)
+1234,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1234.png,1,K/I,3,4,2025-04-28,29.0,20,Partly cloudy (80-90%)
+1235,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1235.png,1,K/I,3,8,2025-04-28,30.0,25,Partly cloudy (80-90%)
+1236,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1236.png,1,K/I,2,7,2025-04-28,28.0,25,Partly cloudy (80-90%)
+1237,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1237.png,1,K/I,7,5,2025-04-28,25.0,20,Partly cloudy (80-90%)
+1238,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1238.png,1,K/II,4,7,2025-04-28,26.0,25,Partly cloudy (80-90%)
+1239,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1239.png,1,K/II,3,8,2025-04-28,24.0,25,Partly cloudy (80-90%)
+1240,Alternaria_1st_control,../data/raw/rgb/rgb\Alternaria_1st_control\1240.png,1,K/II,5,"9,10",2025-04-28,31.0,25,Partly cloudy (80-90%)
+1052,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1052.png,1,028/I,3,,2025-04-11,45.0,50,Cloudy 100%
+1053,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1053.png,1,028/I,3,,2025-04-11,34.0,31,Cloudy 100%
+1054,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1054.png,1,028/I,2,,2025-04-11,35.0,37,Cloudy 100%
+1055,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1055.png,1,028/I,,,2025-04-11,65.0,44,Cloudy 100%
+1056,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1056.png,1,028/II,,,2025-04-11,66.0,42,Cloudy 100%
+1057,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1057.png,1,028/II,2,,2025-04-11,43.0,34,Cloudy 100%
+1058,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1058.png,1,028/II,4,,2025-04-11,35.0,40,Cloudy 100%
+1059,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1059.png,1,028/III,,,2025-04-11,80.0,20,Cloudy 100%
+1060,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1060.png,1,028/III,3,,2025-04-11,41.0,17,Cloudy 100%
+1061,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1061.png,1,028/III,3,,2025-04-11,41.0,23,Cloudy 100%
+1062,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1062.png,1,028/III,2,,2025-04-11,41.0,23,Cloudy 100%
+1063,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1063.png,1,028/V,4,,2025-04-11,36.0,15,Cloudy 100%
+1064,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1064.png,1,028/V,4,,2025-04-11,36.0,20,Cloudy 100%
+1065,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1065.png,1,028/V,3,,2025-04-11,30.0,20,Cloudy 100%
+1066,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1066.png,1,028/V,,,2025-04-11,51.0,20,Cloudy 100%
+1067,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1067.png,1,028/IV,2,,2025-04-11,33.0,20,Sunny 100%
+1068,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1068.png,1,028/IV,3,,2025-04-11,34.0,17,Sunny 100%
+1069,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1069.png,1,028/IV,3,,2025-04-11,34.0,22,Sunny 100%
+1070,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1070.png,1,028/IV,,,2025-04-11,65.0,20,Sunny 100%
+1071,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1071.png,1,065/I,4,,2025-04-11,33.0,20,Sunny 100%
+1072,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1072.png,1,065/I,3,,2025-04-11,28.0,22,Sunny 100%
+1073,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1073.png,1,065/III,4,,2025-04-11,32.0,22,Sunny 100%
+1075,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1075.png,1,065/III,4,,2025-04-11,40.0,23,Sunny 100%
+1076,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1076.png,1,065/III,,,2025-04-11,60.0,23,Sunny 100%
+1077,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1077.png,1,065/III,6,,2025-04-11,32.0,20,Sunny 100%
+1078,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1078.png,1,065/IV,2,,2025-04-11,34.0,22,Sunny 100%
+1079,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1079.png,1,065/IV,3,,2025-04-11,29.0,23,Sunny 100%
+1080,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1080.png,1,065/IV,3,,2025-04-11,38.0,25,Sunny 100%
+1081,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1081.png,1,065/IV,,,2025-04-11,59.0,25,Sunny 100%
+1082,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1082.png,1,065/II,2,,2025-04-11,33.0,25,Sunny 100%
+1083,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1083.png,1,065/II,3,,2025-04-11,32.0,25,Sunny 100%
+1084,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1084.png,1,065/V,4,,2025-04-11,35.0,30,Sunny 100%
+1085,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1085.png,1,065/V,3,,2025-04-11,34.0,25,Sunny 100%
+1086,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1086.png,1,028/II,2,,2025-04-14,43.0,25,Partly cloudy (90%)
+1087,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1087.png,1,028/II,4,,2025-04-14,34.0,30,Partly cloudy (90%)
+1088,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1088.png,1,028/I,3,,2025-04-14,36.0,35,Partly cloudy (90%)
+1089,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1089.png,1,028/I,4,,2025-04-14,40.0,35,Partly cloudy (90%)
+1090,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1090.png,1,028/III,4,,2025-04-14,34.0,40,Partly cloudy (90%)
+1091,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1091.png,1,028/III,3,,2025-04-14,30.0,40,Partly cloudy (90%)
+1092,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1092.png,1,028/V,5,,2025-04-14,36.0,40,Partly cloudy (90%)
+1093,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1093.png,1,028/V,4,,2025-04-14,42.0,35,Partly cloudy (90%)
+1094,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1094.png,1,028/V,3,,2025-04-14,34.0,40,Partly cloudy (90%)
+1095,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1095.png,1,028/IV,2,,2025-04-14,38.0,50,Partly cloudy (90%)
+1096,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1096.png,1,028/IV,3,,2025-04-14,40.0,50,Partly cloudy (90%)
+1097,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1097.png,1,065/III,5,,2025-04-14,37.0,35,Partly cloudy (90%)
+1098,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1098.png,1,065/III,4,,2025-04-14,42.0,40,Partly cloudy (90%)
+1099,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1099.png,1,065/I,3,,2025-04-14,40.0,45,Partly cloudy (90%)
+1100,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1100.png,1,065/I,4,,2025-04-14,40.0,45,Partly cloudy (90%)
+1101,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1101.png,1,065/V,3,,2025-04-14,37.0,45,Partly cloudy (90%)
+1102,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1102.png,1,065/V,4,,2025-04-14,36.0,50,Partly cloudy (90%)
+1103,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1103.png,1,065/II,2,,2025-04-14,36.0,65,Partly cloudy (90%)
+1104,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1104.png,1,065/II,3,,2025-04-14,40.0,70,Partly cloudy (90%)
+1105,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1105.png,1,065/IV,2,,2025-04-14,36.0,100,Partly cloudy (90%)
+1106,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1106.png,1,065/IV,3,,2025-04-14,34.0,100,Partly cloudy (90%)
+1107,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1107.png,1,065/I,3,,2025-04-15,43.0,22,Sunny 100%
+1108,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1108.png,1,065/I,4,,2025-04-15,46.0,25,Sunny 100%
+1109,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1109.png,1,065/I,,,2025-04-15,70.0,16,Sunny 100%
+1110,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1110.png,1,065/III,4,,2025-04-15,36.0,20,Sunny 100%
+1111,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1111.png,1,065/III,5,,2025-04-15,33.0,20,Sunny 100%
+1112,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1112.png,1,065/IV,2,,2025-04-15,38.0,20,Sunny 100%
+1114,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1114.png,1,065/IV,3,,2025-04-15,35.0,15,Sunny 100%
+1116,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1116.png,1,065/IV,,,2025-04-15,72.0,13,Sunny 100%
+1117,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1117.png,1,065/II,,,2025-04-15,83.0,13,Sunny 100%
+1118,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1118.png,1,065/II,2,,2025-04-15,38.0,13,Sunny 100%
+1119,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1119.png,1,065/II,3,,2025-04-15,27.0,13,Sunny 100%
+1120,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1120.png,1,065/II,4,,2025-04-15,37.0,13,Sunny 100%
+1121,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1121.png,1,065/V,3,,2025-04-15,30.0,13,Sunny 100%
+1122,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1122.png,1,065/V,4,,2025-04-15,36.0,13,Sunny 100%
+1123,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1123.png,1,028/IV,2,,2025-04-15,32.0,10,Sunny 100%
+1125,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1125.png,1,028/IV,3,,2025-04-15,34.0,13,Sunny 100%
+1126,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1126.png,1,028/IV,4,,2025-04-15,32.0,13,Sunny 100%
+1127,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1127.png,1,028/IV,,,2025-04-15,65.0,13,Sunny 100%
+1128,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1128.png,1,028/V,,,2025-04-15,80.0,13,Sunny 100%
+1129,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1129.png,1,028/V,3,,2025-04-15,29.0,13,Sunny 100%
+1130,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1130.png,1,028/V,4,,2025-04-15,35.0,13,Sunny 100%
+1131,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1131.png,1,028/V,5,,2025-04-15,35.0,13,Sunny 100%
+1132,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1132.png,1,028/II,2,,2025-04-15,31.0,13,Sunny 100%
+1133,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1133.png,1,028/II,3,,2025-04-15,30.0,13,Sunny 100%
+1134,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1134.png,1,028/II,4,,2025-04-15,31.0,13,Sunny 100%
+1135,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1135.png,1,028/II,,,2025-04-15,95.0,10,Sunny 100%
+1136,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1136.png,1,028/I,,,2025-04-15,90.0,14,Sunny 100%
+1137,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1137.png,1,028/I,2,,2025-04-15,28.0,7,Sunny 100%
+1138,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1138.png,1,028/I,3,,2025-04-15,32.0,11,Sunny 100%
+1139,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1139.png,1,028/I,4,,2025-04-15,27.0,15,Sunny 100%
+1140,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1140.png,1,028/II,2,,2025-04-15,32.0,11,Sunny 100%
+1141,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1141.png,1,028/II,4,,2025-04-15,40.0,16,Sunny 100%
+1142,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1142.png,1,028/II,,,2025-04-15,100.0,12,Sunny 100%
+1143,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1143.png,1,065/V,,,2025-04-15,82.0,13,Sunny 100%
+1159,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1159.png,1,028/II,2,3,2025-04-18,25.0,20,Sunny 100%
+1160,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1160.png,1,028/II,2,2,2025-04-18,26.0,23,Sunny 100%
+1161,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1161.png,1,028/II,4,3,2025-04-18,23.0,30,Sunny 100%
+1162,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1162.png,1,028/II,3,,2025-04-18,33.0,35,Sunny 100%
+1163,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1163.png,1,028/II,4,"8,9",2025-04-18,28.0,20,Sunny 100%
+1164,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1164.png,1,028/II,5,9,2025-04-18,21.0,23,Sunny 100%
+1165,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1165.png,1,028/I,3,4,2025-04-18,23.0,25,Sunny 100%
+1166,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1166.png,1,028/I,4,3,2025-04-18,24.0,25,Sunny 100%
+1168,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1168.png,1,028/V,5,9,2025-04-18,23.0,12,Sunny 100%
+1169,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1169.png,1,028/V,4,"8,9",2025-04-18,28.0,10,Sunny 100%
+1170,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1170.png,1,028/V,3,7,2025-04-18,23.0,13,Sunny 100%
+1171,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1171.png,1,028/IV,4,7,2025-04-18,23.0,12,Sunny 100%
+1172,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1172.png,1,028/IV,3,8,2025-04-18,19.0,14,Sunny 100%
+1173,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1173.png,1,028/III,2,5,2025-04-18,23.0,14,Sunny 100%
+1174,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1174.png,1,028/III,3,7,2025-04-18,25.0,10,Sunny 100%
+1175,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1175.png,1,065/I,4,7,2025-04-18,25.0,12,Sunny 100%
+1176,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1176.png,1,065/I,3,7,2025-04-18,26.0,15,Sunny 100%
+1177,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1177.png,1,065/V,3,4,2025-04-18,18.0,15,Sunny 100%
+1178,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1178.png,1,065/V,2,5,2025-04-18,22.0,18,Sunny 100%
+1179,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1179.png,1,065/IV,3,8,2025-04-18,25.0,20,Sunny 100%
+1180,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1180.png,1,065/IV,2,8,2025-04-18,21.0,21,Sunny 100%
+1181,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1181.png,1,065/III,3,6,2025-04-18,24.0,35,Sunny 100%
+1182,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1182.png,1,065/III,4,8,2025-04-18,25.0,35,Sunny 100%
+1183,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1183.png,1,065/II,2,4,2025-04-18,23.0,25,Sunny 100%
+1184,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1184.png,1,065/II,4,4,2025-04-18,28.0,25,Sunny 100%
+1185,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1185.png,1,028/IV,3,8,2025-04-22,18.0,10,Partly cloudy (20-30%)
+1186,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1186.png,1,028/IV,4,8,2025-04-22,20.0,6,Partly cloudy (20-30%)
+1187,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1187.png,1,028/IV,4,8,2025-04-22,20.0,9,Partly cloudy (20-30%)
+1188,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1188.png,1,028/V,3,7,2025-04-22,20.0,13,Partly cloudy (20-30%)
+1190,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1190.png,1,028/V,4,"8,9",2025-04-22,19.0,11,Partly cloudy (20-30%)
+1191,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1191.png,1,028/V,5,9,2025-04-22,24.0,12,Partly cloudy (20-30%)
+1192,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1192.png,1,028/III,3,7,2025-04-22,20.0,13,Partly cloudy (20-30%)
+1193,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1193.png,1,028/III,2,5,2025-04-22,14.0,21,Partly cloudy (20-30%)
+1194,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1194.png,1,028/I,3,4,2025-04-22,19.0,20,Partly cloudy (20-30%)
+1195,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1195.png,1,028/I,4,3,2025-04-22,16.0,16,Partly cloudy (20-30%)
+1197,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1197.png,1,028/II,4,3,2025-04-22,21.0,31,Partly cloudy (20-30%)
+1198,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1198.png,1,028/II,2,3,2025-04-22,25.0,50,Partly cloudy (20-30%)
+1199,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1199.png,1,028/II,2,2,2025-04-22,25.0,59,Partly cloudy (20-30%)
+1200,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1200.png,1,065/I,3,4,2025-04-22,21.0,14,Partly cloudy (20-30%)
+1201,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1201.png,1,065/I,4,7,2025-04-22,18.0,18,Partly cloudy (20-30%)
+1202,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1202.png,1,065/III,3,6,2025-04-22,13.0,28,Partly cloudy (20-30%)
+1203,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1203.png,1,065/III,4,8,2025-04-22,15.0,28,Partly cloudy (20-30%)
+1204,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1204.png,1,065/IV,3,8,2025-04-22,19.0,26,Partly cloudy (20-30%)
+1205,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1205.png,1,065/IV,2,8,2025-04-22,17.0,20,Partly cloudy (20-30%)
+1206,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1206.png,1,065/V,2,5,2025-04-22,14.0,15,Partly cloudy (20-30%)
+1207,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1207.png,1,065/V,3,4,2025-04-22,16.0,19,Partly cloudy (20-30%)
+1208,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1208.png,1,065/II,2,4,2025-04-22,18.0,14,Partly cloudy (20-30%)
+1209,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1209.png,1,065/II,4,4,2025-04-22,17.0,18,Partly cloudy (20-30%)
+1211,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1211.png,1,028/IV,4,8,2025-04-25,30.0,22,Sunny 100%
+1212,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1212.png,1,028/IV,3,8,2025-04-25,31.0,25,Sunny 100%
+1213,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1213.png,1,065/I,4,7,2025-04-25,30.0,24,Sunny 100%
+1214,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1214.png,1,065/I,3,4,2025-04-25,23.0,24,Sunny 100%
+1215,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1215.png,1,065/II,2,5,2025-04-25,17.0,40,Sunny 100%
+1216,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1216.png,1,065/II,4,4,2025-04-25,18.0,26,Sunny 100%
+1217,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1217.png,1,065/III,4,8,2025-04-25,18.0,27,Sunny 100%
+1218,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1218.png,1,065/III,3,6,2025-04-25,17.0,37,Sunny 100%
+1219,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1219.png,1,065/IV,2,8,2025-04-25,19.0,30,Sunny 100%
+1220,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1220.png,1,065/IV,3,8,2025-04-25,18.0,28,Sunny 100%
+1221,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1221.png,1,065/V,3,4,2025-04-25,19.0,24,Sunny 100%
+1222,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1222.png,1,065/V,2,4,2025-04-25,17.0,26,Sunny 100%
+1223,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1223.png,1,028/III,2,5,2025-04-25,20.0,28,Sunny 100%
+1224,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1224.png,1,028/III,3,7,2025-04-25,17.0,24,Sunny 100%
+1225,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1225.png,1,028/V,5,11,2025-04-25,17.0,25,Sunny 100%
+1226,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1226.png,1,028/V,4,"8,9",2025-04-25,16.0,26,Sunny 100%
+1227,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1227.png,1,028/V,3,7,2025-04-25,14.0,40,Sunny 100%
+1228,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1228.png,1,028/II,4,3,2025-04-25,27.0,17,Sunny 100%
+1229,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1229.png,1,028/II,2,3,2025-04-25,23.0,31,Sunny 100%
+1230,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1230.png,1,028/II,2,2,2025-04-25,20.0,17,Sunny 100%
+1231,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1231.png,1,028/I,3,4,2025-04-25,22.0,37,Cloudy 100%
+1232,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1232.png,1,028/I,4,3,2025-04-25,23.0,25,Cloudy 100%
+1241,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1241.png,1,028/V,4,"8,9",2025-04-29,15.0,53,Sunny 100%
+1242,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1242.png,1,028/V,3,7,2025-04-29,17.0,36,Sunny 100%
+1243,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1243.png,1,028/V,5,11,2025-04-29,17.0,50,Sunny 100%
+1244,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1244.png,1,028/I,3,4,2025-04-29,24.0,34,Sunny 100%
+1245,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1245.png,1,028/I,4,3,2025-04-29,18.0,40,Sunny 100%
+1246,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1246.png,1,028/II,4,3,2025-04-29,23.0,30,Sunny 100%
+1247,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1247.png,1,028/II,2,3,2025-04-29,25.0,56,Sunny 100%
+1248,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1248.png,1,028/II,2,2,2025-04-29,23.0,28,Sunny 100%
+1249,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1249.png,1,028/III,2,5,2025-04-29,19.0,44,Sunny 100%
+1250,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1250.png,1,028/III,3,7,2025-04-29,16.0,42,Sunny 100%
+1251,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1251.png,1,028/IV,3,8,2025-04-29,22.0,42,Sunny 100%
+1252,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1252.png,1,028/IV,4,8,2025-04-29,17.0,42,Partly cloudy (50%)
+1253,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1253.png,1,065/I,4,7,2025-04-29,17.0,44,Partly cloudy (50%)
+1254,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1254.png,1,065/I,3,4,2025-04-29,25.0,53,Partly cloudy (50%)
+1255,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1255.png,1,065/II,4,4,2025-04-29,25.0,25,Partly cloudy (50%)
+1256,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1256.png,1,065/II,2,5,2025-04-29,19.0,30,Partly cloudy (50%)
+1257,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1257.png,1,065/V,3,4,2025-04-29,19.0,41,Partly cloudy (50%)
+1258,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1258.png,1,065/V,2,4,2025-04-29,15.0,50,Partly cloudy (50%)
+1259,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1259.png,1,065/IV,3,8,2025-04-29,17.0,22,Partly cloudy (50%)
+1260,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1260.png,1,065/IV,2,8,2025-04-29,17.0,39,Partly cloudy (50%)
+1261,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1261.png,1,065/III,3,6,2025-04-29,15.0,28,Partly cloudy (50%)
+1262,Alternaria_1st_trial,../data/raw/rgb/rgb\Alternaria_1st_trial\1262.png,1,065/III,4,8,2025-04-29,16.0,23,Partly cloudy (50%)
+1264,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1264.png,2,K/I,3,4,2025-05-02,34.0,20,Sunny 100%
+1265,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1265.png,2,K/I,2,8,2025-05-02,30.0,20,Sunny 100%
+1266,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1266.png,2,K/I,6,G,2025-05-02,30.0,18,Sunny 100%
+1267,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1267.png,2,K/I,7,G,2025-05-02,29.0,16,Sunny 100%
+1268,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1268.png,2,K/II,4,G,2025-05-02,24.0,18,Sunny 100%
+1269,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1269.png,2,K/II,3,7,2025-05-02,23.0,18,Sunny 100%
+1270,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1270.png,2,K/II,6,5,2025-05-02,29.0,10,Sunny 100%
+1271,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1271.png,2,K/II,7,13,2025-05-02,29.0,18,Sunny 100%
+1376,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1376.png,2,K/I,3,4,2025-05-09,24.0,13,Partly cloudy (90%)
+1377,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1377.png,2,K/I,2,8,2025-05-09,32.0,15,Partly cloudy (90%)
+1378,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1378.png,2,K/I,7,G,2025-05-09,26.0,13,Partly cloudy (90%)
+1379,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1379.png,2,K/I,6,G,2025-05-09,28.0,15,Partly cloudy (90%)
+1380,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1380.png,2,K/II,6,5,2025-05-09,26.0,13,Partly cloudy (90%)
+1381,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1381.png,2,K/II,7,13,2025-05-09,22.0,14,Partly cloudy (90%)
+1382,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1382.png,2,K/II,4,G,2025-05-09,24.0,13,Partly cloudy (90%)
+1383,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1383.png,2,K/II,3,7,2025-05-09,23.0,13,Partly cloudy (90%)
+1496,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1496.png,2,K/I,4,G,2025-05-16,26.0,75,Cloudy 100%
+1497,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1497.png,2,K/I,3,G,2025-05-16,26.0,70,Cloudy 100%
+1498,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1498.png,2,K/I,3,5,2025-05-16,30.0,80,Cloudy 100%
+1499,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1499.png,2,K/I,6,9,2025-05-16,25.0,80,Cloudy 100%
+1500,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1500.png,2,K/II,3,9,2025-05-16,26.0,60,Cloudy 100%
+1501,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1501.png,2,K/II,2,4,2025-05-16,27.0,50,Cloudy 100%
+1502,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1502.png,2,K/II,5,G,2025-05-16,23.0,50,Cloudy 100%
+1503,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1503.png,2,K/II,4,1,2025-05-16,25.0,60,Cloudy 100%
+1548,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1548.png,2,K/I,2,G,2025-05-22,20.0,14,Partly cloudy (<30%)
+1549,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1549.png,2,K/I,3,G,2025-05-22,28.0,20,Partly cloudy (<30%)
+1550,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1550.png,2,K/I,2,5,2025-05-22,22.0,16,Partly cloudy (<30%)
+1551,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1551.png,2,K/I,5,9,2025-05-22,21.0,22,Partly cloudy (<30%)
+1552,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1552.png,2,K/II,4,1,2025-05-22,24.0,20,Partly cloudy (<30%)
+1553,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1553.png,2,K/II,3,9,2025-05-22,24.0,22,Partly cloudy (<30%)
+1554,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1554.png,2,K/II,5,G,2025-05-22,23.0,14,Partly cloudy (<30%)
+1555,Alternaria_2nd_control,../data/raw/rgb/rgb\Alternaria_2nd_control\1555.png,2,K/II,2,4,2025-05-22,22.0,15,Partly cloudy (<30%)
+1272,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1272.png,2,065/I,2,4,2025-05-02,30.0,25,Partly cloudy (20%)
+1273,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1273.png,2,065/I,3,6,2025-05-02,27.0,20,Partly cloudy (20%)
+1274,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1274.png,2,065/II,3,4,2025-05-02,25.0,30,Partly cloudy (20%)
+1275,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1275.png,2,065/II,4,G,2025-05-02,24.0,30,Partly cloudy (20%)
+1276,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1276.png,2,065/III,4,6,2025-05-02,30.0,30,Partly cloudy (20%)
+1277,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1277.png,2,065/III,6,5,2025-05-02,25.0,25,Partly cloudy (20%)
+1278,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1278.png,2,065/IV,5,4,2025-05-02,31.0,25,Partly cloudy (20%)
+1279,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1279.png,2,065/IV,4,4,2025-05-02,25.0,25,Partly cloudy (20%)
+1280,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1280.png,2,065/V,2,7,2025-05-02,21.0,25,Partly cloudy (20%)
+1281,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1281.png,2,065/V,4,6,2025-05-02,26.0,30,Partly cloudy (20%)
+1282,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1282.png,2,028/I,4,7,2025-05-02,24.0,30,Partly cloudy (20%)
+1283,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1283.png,2,028/I,5,5,2025-05-02,28.0,25,Partly cloudy (20%)
+1284,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1284.png,2,028/II,3,3,2025-05-02,28.0,25,Partly cloudy (20%)
+1285,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1285.png,2,028/II,4,3,2025-05-02,24.0,25,Partly cloudy (20%)
+1286,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1286.png,2,028/III,4,8,2025-05-02,24.0,30,Partly cloudy (70%)
+1287,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1287.png,2,028/III,2,1,2025-05-02,24.0,30,Partly cloudy (70%)
+1288,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1288.png,2,028/IV,3,4,2025-05-02,25.0,30,Partly cloudy (70%)
+1289,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1289.png,2,028/IV,4,G,2025-05-02,21.0,25,Partly cloudy (70%)
+1290,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1290.png,2,028/V,3,6,2025-05-02,23.0,25,Partly cloudy (70%)
+1291,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1291.png,2,028/V,4,4,2025-05-02,23.0,25,Partly cloudy (70%)
+1292,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1292.png,2,065/I,3,6,2025-05-03,18.0,25,Sunny 100%
+1293,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1293.png,2,065/I,2,4,2025-05-03,23.0,40,Sunny 100%
+1294,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1294.png,2,065/III,4,6,2025-05-03,26.0,33,Sunny 100%
+1295,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1295.png,2,065/III,6,5,2025-05-03,35.0,33,Sunny 100%
+1296,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1296.png,2,065/II,3,4,2025-05-03,23.0,27,Sunny 100%
+1297,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1297.png,2,065/II,4,5,2025-05-03,21.0,34,Sunny 100%
+1298,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1298.png,2,065/IV,4,6,2025-05-03,23.0,23,Sunny 100%
+1299,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1299.png,2,065/IV,2,7,2025-05-03,23.0,26,Sunny 100%
+1300,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1300.png,2,065/V,4,4,2025-05-03,25.0,33,Sunny 100%
+1301,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1301.png,2,065/V,5,4,2025-05-03,27.0,13,Sunny 100%
+1302,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1302.png,2,028/III,4,8,2025-05-03,21.0,23,Sunny 100%
+1303,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1303.png,2,028/III,2,1,2025-05-03,22.0,20,Sunny 100%
+1304,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1304.png,2,028/I,4,7,2025-05-03,22.0,19,Sunny 100%
+1305,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1305.png,2,028/I,5,5,2025-05-03,25.0,16,Sunny 100%
+1306,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1306.png,2,028/II,3,3,2025-05-03,24.0,17,Sunny 100%
+1307,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1307.png,2,028/II,4,3,2025-05-03,23.0,30,Sunny 100%
+1308,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1308.png,2,028/V,3,6,2025-05-03,20.0,13,Partly cloudy (20%)
+1309,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1309.png,2,028/V,4,4,2025-05-03,23.0,16,Partly cloudy (20%)
+1310,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1310.png,2,028/IV,4,G,2025-05-03,23.0,34,Partly cloudy (20%)
+1311,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1311.png,2,028/IV,3,4,2025-05-03,23.0,37,Partly cloudy (20%)
+1329,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1329.png,2,065/I,2,4,2025-05-07,26.0,45,Partly cloudy (80%)
+1330,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1330.png,2,065/I,3,6,2025-05-07,26.0,50,Partly cloudy (80%)
+1331,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1331.png,2,065/III,6,5,2025-05-07,23.0,45,Partly cloudy (80%)
+1332,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1332.png,2,065/III,4,6,2025-05-07,29.0,45,Partly cloudy (80%)
+1333,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1333.png,2,065/III,3,8,2025-05-07,29.0,45,Partly cloudy (80%)
+1334,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1334.png,2,065/II,3,4,2025-05-07,23.0,40,Partly cloudy (80%)
+1335,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1335.png,2,065/II,4,G,2025-05-07,20.0,35,Partly cloudy (80%)
+1336,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1336.png,2,065/IV,4,"6,8",2025-05-07,27.0,40,Partly cloudy (80%)
+1337,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1337.png,2,065/IV,3,7,2025-05-07,23.0,40,Partly cloudy (80%)
+1338,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1338.png,2,065/V,4,4,2025-05-07,24.0,35,Partly cloudy (80%)
+1339,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1339.png,2,065/V,5,4,2025-05-07,23.0,50,Partly cloudy (80%)
+1340,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1340.png,2,028/III,4,8,2025-05-07,26.0,70,Partly cloudy (90%)
+1341,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1341.png,2,028/III,2,1,2025-05-07,21.0,45,Partly cloudy (90%)
+1342,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1342.png,2,028/I,4,7,2025-05-07,21.0,40,Partly cloudy (50%)
+1343,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1343.png,2,028/I,5,5,2025-05-07,24.0,40,Partly cloudy (50%)
+1344,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1344.png,2,028/II,3,3,2025-05-07,22.0,40,Partly cloudy (50%)
+1345,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1345.png,2,028/II,4,3,2025-05-07,21.0,45,Partly cloudy (50%)
+1346,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1346.png,2,028/V,3,6,2025-05-07,19.0,35,Partly cloudy (50%)
+1347,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1347.png,2,028/V,4,4,2025-05-07,24.0,50,Partly cloudy (50%)
+1348,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1348.png,2,028/IV,3,4,2025-05-07,21.0,35,Partly cloudy (50%)
+1349,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1349.png,2,028/IV,4,G,2025-05-07,,35,Partly cloudy (50%)
+1384,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1384.png,2,065/III,4,6,2025-05-09,33.0,13,Partly cloudy (90%)
+1385,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1385.png,2,065/III,3,8,2025-05-09,22.0,10,Partly cloudy (90%)
+1386,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1386.png,2,065/III,6,5,2025-05-09,27.0,6,Partly cloudy (90%)
+1387,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1387.png,2,065/I,2,4,2025-05-09,25.0,10,Partly cloudy (90%)
+1388,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1388.png,2,065/I,3,6,2025-05-09,22.0,12,Partly cloudy (90%)
+1389,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1389.png,2,065/II,3,4,2025-05-09,23.0,5,Partly cloudy (90%)
+1390,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1390.png,2,065/II,4,G,2025-05-09,24.0,12,Partly cloudy (90%)
+1391,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1391.png,2,065/IV,4,"6,8",2025-05-09,26.0,8,Partly cloudy (90%)
+1392,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1392.png,2,065/IV,2,7,2025-05-09,20.0,6,Partly cloudy (90%)
+1393,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1393.png,2,065/V,4,4,2025-05-09,21.0,4,Partly cloudy (90%)
+1394,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1394.png,2,065/V,5,4,2025-05-09,23.0,6,Partly cloudy (90%)
+1395,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1395.png,2,028/III,4,8,2025-05-09,22.0,15,Partly cloudy (50%)
+1396,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1396.png,2,028/III,2,1,2025-05-09,17.0,15,Partly cloudy (50%)
+1397,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1397.png,2,028/II,3,3,2025-05-09,20.0,8,Partly cloudy (50%)
+1398,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1398.png,2,028/II,4,3,2025-05-09,24.0,7,Partly cloudy (50%)
+1399,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1399.png,2,028/I,5,5,2025-05-09,24.0,8,Partly cloudy (50%)
+1400,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1400.png,2,028/I,4,8,2025-05-09,25.0,8,Partly cloudy (50%)
+1401,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1401.png,2,028/I,4,7,2025-05-09,24.0,10,Partly cloudy (50%)
+1402,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1402.png,2,028/IV,4,G,2025-05-09,24.0,15,Partly cloudy (50%)
+1403,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1403.png,2,028/IV,3,4,2025-05-09,23.0,15,Partly cloudy (50%)
+1404,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1404.png,2,028/V,3,6,2025-05-09,21.0,15,Partly cloudy (50%)
+1405,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1405.png,2,028/V,4,4,2025-05-09,30.0,20,Partly cloudy (50%)
+1406,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1406.png,2,065/III,6,5,2025-05-12,32.0,40,Sunny 100%
+1407,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1407.png,2,065/III,4,6,2025-05-12,31.0,53,Sunny 100%
+1408,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1408.png,2,065/III,3,8,2025-05-12,21.0,72,Sunny 100%
+1409,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1409.png,2,065/III,3,8,2025-05-12,21.0,56,Sunny 100%
+1410,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1410.png,2,065/I,3,6,2025-05-12,17.0,47,Sunny 100%
+1411,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1411.png,2,065/I,2,4,2025-05-12,23.0,42,Sunny 100%
+1412,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1412.png,2,065/IV,2,7,2025-05-12,19.0,30,Sunny 100%
+1413,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1413.png,2,065/IV,4,8,2025-05-12,17.0,40,Sunny 100%
+1414,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1414.png,2,065/IV,4,6,2025-05-12,19.0,37,Sunny 100%
+1415,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1415.png,2,065/II,4,5,2025-05-12,23.0,27,Sunny 100%
+1416,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1416.png,2,065/II,3,4,2025-05-12,25.0,30,Sunny 100%
+1417,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1417.png,2,065/V,4,4,2025-05-12,26.0,41,Sunny 100%
+1418,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1418.png,2,065/V,5,4,2025-05-12,27.0,22,Sunny 100%
+1419,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1419.png,2,028/IV,4,G,2025-05-12,21.0,21,Sunny 100%
+1420,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1420.png,2,028/IV,3,4,2025-05-12,26.0,34,Sunny 100%
+1421,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1421.png,2,028/I,5,5,2025-05-12,27.0,33,Sunny 100%
+1422,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1422.png,2,028/I,4,7,2025-05-12,23.0,30,Sunny 100%
+1423,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1423.png,2,028/V,4,4,2025-05-12,29.0,22,Sunny 100%
+1424,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1424.png,2,028/V,3,6,2025-05-12,25.0,22,Sunny 100%
+1425,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1425.png,2,028/II,4,3,2025-05-12,30.0,30,Sunny 100%
+1426,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1426.png,2,028/II,3,3,2025-05-12,36.0,21,Sunny 100%
+1427,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1427.png,2,028/III,4,8,2025-05-12,28.0,23,Sunny 100%
+1428,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1428.png,2,028/III,2,1,2025-05-12,24.0,33,Sunny 100%
+1446,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1446.png,2,065/II,3,4,2025-05-15,27.0,40,Cloudy 100%
+1447,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1447.png,2,065/II,4,G,2025-05-15,22.0,42,Cloudy 100%
+1448,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1448.png,2,065/III,6,5,2025-05-15,33.0,58,Cloudy 100%
+1449,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1449.png,2,065/III,4,6,2025-05-15,32.0,42,Cloudy 100%
+1450,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1450.png,2,065/III,3,8,2025-05-15,29.0,40,Cloudy 100%
+1451,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1451.png,2,065/I,3,6,2025-05-15,16.0,74,Cloudy 100%
+1452,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1452.png,2,065/I,2,4,2025-05-15,30.0,40,Cloudy 100%
+1453,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1453.png,2,065/IV,4,6,2025-05-15,21.0,40,Cloudy 100%
+1454,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1454.png,2,065/IV,4,8,2025-05-15,15.0,45,Cloudy 100%
+1455,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1455.png,2,065/IV,2,7,2025-05-15,25.0,60,Cloudy 100%
+1456,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1456.png,2,065/V,5,4,2025-05-15,27.0,75,Cloudy 100%
+1457,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1457.png,2,065/V,4,4,2025-05-15,25.0,50,Cloudy 100%
+1458,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1458.png,2,028/IV,4,G,2025-05-15,19.0,70,Cloudy 100%
+1459,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1459.png,2,028/IV,3,4,2025-05-15,27.0,70,Cloudy 100%
+1460,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1460.png,2,028/I,5,5,2025-05-15,26.0,124,Cloudy 100%
+1461,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1461.png,2,028/I,4,7,2025-05-15,24.0,100,Cloudy 100%
+1462,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1462.png,2,028/II,3,3,2025-05-15,29.0,70,Cloudy 100%
+1463,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1463.png,2,028/II,4,3,2025-05-15,25.0,100,Cloudy 100%
+1464,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1464.png,2,028/V,3,6,2025-05-15,24.0,100,Cloudy 100%
+1465,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1465.png,2,028/V,4,4,2025-05-15,24.0,100,Cloudy 100%
+1466,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1466.png,2,028/III,4,8,2025-05-15,23.0,146,Cloudy 100%
+1467,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1467.png,2,028/III,2,1,2025-05-15,24.0,130,Cloudy 100%
+1504,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1504.png,2,065/I,3,6,2025-05-19,22.0,62,Cloudy 100%
+1505,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1505.png,2,065/I,2,4,2025-05-19,29.0,50,Cloudy 100%
+1506,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1506.png,2,065/II,3,4,2025-05-19,25.0,55,Cloudy 100%
+1507,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1507.png,2,065/II,4,G,2025-05-19,24.0,50,Cloudy 100%
+1508,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1508.png,2,065/III,6,5,2025-05-19,38.0,30,Cloudy 100%
+1509,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1509.png,2,065/III,4,6,2025-05-19,35.0,30,Cloudy 100%
+1510,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1510.png,2,065/III,3,8,2025-05-19,26.0,30,Cloudy 100%
+1511,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1511.png,2,065/IV,4,6,2025-05-19,20.0,45,Cloudy 100%
+1512,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1512.png,2,065/IV,4,8,2025-05-19,17.0,53,Cloudy 100%
+1513,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1513.png,2,065/IV,2,7,2025-05-19,24.0,40,Cloudy 100%
+1514,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1514.png,2,065/V,4,4,2025-05-19,34.0,30,Cloudy 100%
+1515,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1515.png,2,065/V,5,4,2025-05-19,34.0,30,Cloudy 100%
+1516,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1516.png,2,028/IV,4,G,2025-05-19,23.0,35,Cloudy 100%
+1517,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1517.png,2,028/IV,3,4,2025-05-19,28.0,30,Cloudy 100%
+1518,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1518.png,2,028/I,5,5,2025-05-19,26.0,20,Cloudy 100%
+1519,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1519.png,2,028/I,4,7,2025-05-19,25.0,20,Cloudy 100%
+1520,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1520.png,2,028/V,4,4,2025-05-19,30.0,13,Cloudy 100%
+1521,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1521.png,2,028/V,3,6,2025-05-19,21.0,30,Cloudy 100%
+1522,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1522.png,2,028/II,4,3,2025-05-19,24.0,30,Cloudy 100%
+1523,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1523.png,2,028/II,3,3,2025-05-19,30.0,20,Cloudy 100%
+1524,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1524.png,2,028/III,4,8,2025-05-19,20.0,50,Cloudy 100%
+1525,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1525.png,2,028/III,3,1,2025-05-19,24.0,40,Cloudy 100%
+1526,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1526.png,2,065/II,4,G,2025-05-22,30.0,35,Partly cloudy (90%)
+1527,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1527.png,2,065/II,3,4,2025-05-22,25.0,40,Partly cloudy (90%)
+1528,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1528.png,2,065/III,6,5,2025-05-22,30.0,30,Partly cloudy (90%)
+1529,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1529.png,2,065/III,4,6,2025-05-22,31.0,21,Partly cloudy (90%)
+1530,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1530.png,2,065/III,3,8,2025-05-22,21.0,25,Sunny 100%
+1531,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1531.png,2,065/I,3,6,2025-05-22,19.0,40,Sunny 100%
+1532,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1532.png,2,065/I,2,4,2025-05-22,21.0,36,Sunny 100%
+1533,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1533.png,2,065/IV,4,6,2025-05-22,21.0,35,Sunny 100%
+1534,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1534.png,2,065/IV,4,8,2025-05-22,15.0,40,Sunny 100%
+1535,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1535.png,2,065/IV,2,7,2025-05-22,23.0,40,Sunny 100%
+1536,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1536.png,2,065/V,4,4,2025-05-22,27.0,35,Sunny 100%
+1537,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1537.png,2,065/V,5,4,2025-05-22,29.0,40,Sunny 100%
+1538,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1538.png,2,028/I,4,7,2025-05-22,21.0,25,Sunny 100%
+1539,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1539.png,2,028/I,5,5,2025-05-22,25.0,44,Sunny 100%
+1540,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1540.png,2,028/IV,3,4,2025-05-22,33.0,30,Sunny 100%
+1541,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1541.png,2,028/IV,4,G,2025-05-22,26.0,20,Sunny 100%
+1542,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1542.png,2,028/II,3,3,2025-05-22,29.0,30,Sunny 100%
+1543,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1543.png,2,028/II,4,3,2025-05-22,25.0,40,Sunny 100%
+1544,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1544.png,2,028/V,4,4,2025-05-22,30.0,15,Partly cloudy (50%)
+1545,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1545.png,2,028/V,3,6,2025-05-22,22.0,20,Partly cloudy (50%)
+1546,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1546.png,2,028/III,4,8,2025-05-22,25.0,20,Partly cloudy (50%)
+1547,Alternaria_2nd_trial,../data/raw/rgb/rgb\Alternaria_2nd_trial\1547.png,2,028/III,2,1,2025-05-22,26.0,25,Partly cloudy (50%)
+1716,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1716.png,3,K/II,P2,G,2025-06-17,25.0,40,Partly cloudy (50%)
+1717,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1717.png,3,K/II,7,G,2025-06-17,27.0,30,Partly cloudy (50%)
+1718,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1718.png,3,K/II,7,7,2025-06-17,27.0,30,Partly cloudy (50%)
+1719,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1719.png,3,K/I,8,G,2025-06-17,25.0,35,Partly cloudy (50%)
+1720,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1720.png,3,K/I,P5,G,2025-06-17,18.0,35,Partly cloudy (50%)
+1721,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1721.png,3,K/I,8,8,2025-06-17,23.0,15,Partly cloudy (50%)
+1722,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1722.png,3,K/II,7,G,2025-06-18,20.0,16,Partly cloudy (90-95%)
+1723,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1723.png,3,K/II,7,7,2025-06-18,24.0,20,Partly cloudy (90-95%)
+1724,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1724.png,3,K/II,P2,G,2025-06-18,21.0,30,Partly cloudy (90-95%)
+1725,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1725.png,3,K/I,8,G,2025-06-18,22.0,25,Partly cloudy (90-95%)
+1726,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1726.png,3,K/I,8,8,2025-06-18,23.0,15,Partly cloudy (90-95%)
+1727,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1727.png,3,K/I,P2,G,2025-06-18,26.0,30,Partly cloudy (90-95%)
+1728,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1728.png,3,K/II,7,G,2025-06-19,21.0,25,Partly cloudy (40%)
+1729,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1729.png,3,K/II,7,7,2025-06-19,23.0,25,Partly cloudy (40%)
+1730,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1730.png,3,K/II,P2,G,2025-06-19,21.0,25,Partly cloudy (40%)
+1731,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1731.png,3,K/I,P2,G,2025-06-19,25.0,20,Partly cloudy (40%)
+1732,Alternaria_3rd_control,../data/raw/rgb/rgb\Alternaria_3rd_control\1732.png,3,K/I,P5,G,2025-06-19,24.0,35,Partly cloudy (40%)
+1556,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1556.png,3,028/I,1,1,2025-05-29,25.0,30,Cloudy 100%
+1557,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1557.png,3,028/I,2,3,2025-05-29,25.0,30,Cloudy 100%
+1558,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1558.png,3,028/I,2,G,2025-05-29,25.0,30,Cloudy 100%
+1559,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1559.png,3,028/III,1,G,2025-05-29,34.0,30,Cloudy 100%
+1560,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1560.png,3,028/III,2,1,2025-05-29,28.0,35,Cloudy 100%
+1561,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1561.png,3,028/III,3,2,2025-05-29,23.0,30,Cloudy 100%
+1562,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1562.png,3,065/IV,7,11,2025-05-29,17.0,30,Cloudy 100%
+1563,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1563.png,3,065/IV,7,G,2025-05-29,18.0,26,Cloudy 100%
+1564,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1564.png,3,065/IV,3,7,2025-05-29,20.0,30,Cloudy 100%
+1565,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1565.png,3,065/III,3,5,2025-05-29,34.0,25,Cloudy 100%
+1566,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1566.png,3,065/III,4,7,2025-05-29,32.0,25,Cloudy 100%
+1567,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1567.png,3,065/III,1,G,2025-05-29,25.0,25,Cloudy 100%
+1568,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1568.png,3,065/II,1,4,2025-05-29,31.0,26,Cloudy 100%
+1569,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1569.png,3,065/II,2,G,2025-05-29,21.0,26,Cloudy 100%
+1570,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1570.png,3,065/II,3,10,2025-05-29,25.0,30,Cloudy 100%
+1571,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1571.png,3,065/I,2,3,2025-05-29,24.0,30,Cloudy 100%
+1572,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1572.png,3,065/I,4,14,2025-05-29,23.0,30,Cloudy 100%
+1573,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1573.png,3,065/I,4,G,2025-05-29,23.0,30,Cloudy 100%
+1574,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1574.png,3,028/IV,4,5,2025-05-29,35.0,40,Cloudy 100%
+1575,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1575.png,3,028/IV,2,8,2025-05-29,25.0,40,Cloudy 100%
+1576,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1576.png,3,028/IV,1,5,2025-05-29,24.0,37,Cloudy 100%
+1577,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1577.png,3,028/III,1,7,2025-05-29,23.0,30,Cloudy 100%
+1578,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1578.png,3,028/III,2,G,2025-05-29,21.0,30,Cloudy 100%
+1579,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1579.png,3,028/III,4,2,2025-05-29,25.0,30,Cloudy 100%
+1580,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1580.png,3,065/I,2,3,2025-06-03,18.0,35,Sunny 100%
+1581,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1581.png,3,065/I,4,G,2025-06-03,19.0,30,Sunny 100%
+1582,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1582.png,3,065/I,4,14,2025-06-03,19.0,20,Sunny 100%
+1583,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1583.png,3,065/II,1,4,2025-06-03,20.0,34,Sunny 100%
+1584,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1584.png,3,065/II,2,G,2025-06-03,24.0,30,Sunny 100%
+1585,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1585.png,3,065/II,3,10,2025-06-03,26.0,34,Sunny 100%
+1586,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1586.png,3,065/III,4,7,2025-06-03,26.0,35,Sunny 100%
+1587,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1587.png,3,065/III,3,5,2025-06-03,30.0,25,Sunny 100%
+1588,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1588.png,3,065/III,1,G,2025-06-03,16.0,35,Sunny 100%
+1589,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1589.png,3,065/IV,3,7,2025-06-03,19.0,40,Sunny 100%
+1590,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1590.png,3,065/IV,7,G,2025-06-03,19.0,30,Sunny 100%
+1591,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1591.png,3,065/IV,7,11,2025-06-03,17.0,30,Sunny 100%
+1592,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1592.png,3,028/IV,4,5,2025-06-03,35.0,25,Sunny 100%
+1593,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1593.png,3,028/IV,2,8,2025-06-03,23.0,31,Sunny 100%
+1594,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1594.png,3,028/IV,1,5,2025-06-03,22.0,25,Sunny 100%
+1595,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1595.png,3,028/III,1,7,2025-06-03,23.0,30,Sunny 100%
+1596,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1596.png,3,028/III,2,G,2025-06-03,17.0,20,Sunny 100%
+1597,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1597.png,3,028/III,4,2,2025-06-03,26.0,25,Sunny 100%
+1598,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1598.png,3,028/II,3,2,2025-06-03,20.0,25,Sunny 100%
+1599,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1599.png,3,028/II,2,1,2025-06-03,27.0,20,Sunny 100%
+1600,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1600.png,3,028/II,1,G,2025-06-03,20.0,15,Sunny 100%
+1601,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1601.png,3,028/I,2,3,2025-06-03,29.0,30,Sunny 100%
+1602,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1602.png,3,028/I,2,G,2025-06-03,19.0,15,Sunny 100%
+1603,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1603.png,3,028/I,1,1,2025-06-03,24.0,15,Sunny 100%
+1604,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1604.png,3,065/I,2,3,2025-06-06,21.0,42,Cloudy 100%
+1605,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1605.png,3,065/I,4,G,2025-06-06,19.0,50,Cloudy 100%
+1606,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1606.png,3,065/I,4,14,2025-06-06,19.0,60,Cloudy 100%
+1607,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1607.png,3,065/II,1,4,2025-06-06,23.0,25,Cloudy 100%
+1608,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1608.png,3,065/II,2,G,2025-06-06,20.0,25,Cloudy 100%
+1609,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1609.png,3,065/II,3,10,2025-06-06,25.0,20,Cloudy 100%
+1610,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1610.png,3,065/III,1,G,2025-06-06,18.0,30,Cloudy 100%
+1611,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1611.png,3,065/III,3,5,2025-06-06,32.0,20,Cloudy 100%
+1612,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1612.png,3,065/III,4,7,2025-06-06,30.0,20,Cloudy 100%
+1613,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1613.png,3,065/IV,3,7,2025-06-06,17.0,30,Cloudy 100%
+1614,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1614.png,3,065/IV,7,11,2025-06-06,16.0,30,Cloudy 100%
+1615,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1615.png,3,065/IV,7,G,2025-06-06,16.0,35,Cloudy 100%
+1616,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1616.png,3,028/IV,1,5,2025-06-06,20.0,40,Cloudy 100%
+1617,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1617.png,3,028/IV,2,8,2025-06-06,22.0,25,Cloudy 100%
+1618,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1618.png,3,028/IV,4,5,2025-06-06,34.0,20,Cloudy 100%
+1619,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1619.png,3,028/II,3,2,2025-06-06,26.0,25,Cloudy 100%
+1620,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1620.png,3,028/II,2,1,2025-06-06,29.0,20,Cloudy 100%
+1621,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1621.png,3,028/II,1,G,2025-06-06,18.0,20,Cloudy 100%
+1622,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1622.png,3,028/III,2,G,2025-06-06,17.0,35,Cloudy 100%
+1623,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1623.png,3,028/III,1,7,2025-06-06,17.0,25,Cloudy 100%
+1624,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1624.png,3,028/III,4,2,2025-06-06,25.0,20,Cloudy 100%
+1625,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1625.png,3,028/I,1,1,2025-06-06,24.0,31,Cloudy 100%
+1626,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1626.png,3,028/I,2,G,2025-06-06,20.0,20,Cloudy 100%
+1627,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1627.png,3,028/I,2,3,2025-06-06,21.0,25,Cloudy 100%
+1628,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1628.png,3,065/I,2,3,2025-06-10,24.0,50,Cloudy 100%
+1629,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1629.png,3,065/I,3,2,2025-06-10,29.0,50,Cloudy 100%
+1630,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1630.png,3,065/I,4,G,2025-06-10,22.0,60,Cloudy 100%
+1631,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1631.png,3,065/I,4,7,2025-06-10,27.0,50,Cloudy 100%
+1632,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1632.png,3,065/II,1,4,2025-06-10,20.0,55,Cloudy 100%
+1633,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1633.png,3,065/II,2,3,2025-06-10,14.0,60,Cloudy 100%
+1634,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1634.png,3,065/II,3,G,2025-06-10,22.0,50,Cloudy 100%
+1635,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1635.png,3,065/III,1,G,2025-06-10,20.0,60,Cloudy 100%
+1636,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1636.png,3,065/III,3,5,2025-06-10,29.0,40,Cloudy 100%
+1637,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1637.png,3,065/III,3,1,2025-06-10,25.0,60,Cloudy 100%
+1638,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1638.png,3,065/IV,5,2,2025-06-10,16.0,50,Cloudy 100%
+1639,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1639.png,3,065/IV,4,3,2025-06-10,18.0,40,Cloudy 100%
+1640,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1640.png,3,065/IV,7,11,2025-06-10,22.0,50,Cloudy 100%
+1641,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1641.png,3,065/IV,7,G,2025-06-10,18.0,40,Cloudy 100%
+1642,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1642.png,3,028/IV,3,G,2025-06-10,22.0,40,Cloudy 100%
+1643,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1643.png,3,028/IV,2,8,2025-06-10,22.0,30,Cloudy 100%
+1644,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1644.png,3,028/IV,4,5,2025-06-10,40.0,30,Cloudy 100%
+1645,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1645.png,3,028/II,1,G,2025-06-10,20.0,30,Cloudy 100%
+1646,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1646.png,3,028/II,2,1,2025-06-10,28.0,50,Cloudy 100%
+1647,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1647.png,3,028/II,3,4,2025-06-10,23.0,60,Cloudy 100%
+1648,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1648.png,3,028/III,4,2,2025-06-10,22.0,50,Cloudy 100%
+1649,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1649.png,3,028/III,3,2,2025-06-10,17.0,40,Cloudy 100%
+1650,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1650.png,3,028/III,2,7,2025-06-10,19.0,20,Cloudy 100%
+1651,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1651.png,3,028/III,1,7,2025-06-10,17.0,30,Cloudy 100%
+1652,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1652.png,3,028/III,1,5,2025-06-10,15.0,70,Cloudy 100%
+1653,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1653.png,3,028/I,1,1,2025-06-10,19.0,20,Cloudy 100%
+1654,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1654.png,3,028/I,2,1,2025-06-10,20.0,40,Cloudy 100%
+1655,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1655.png,3,028/I,2,3,2025-06-10,25.0,40,Cloudy 100%
+1656,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1656.png,3,028/I,3,,2025-06-10,39.0,50,Cloudy 100%
+1657,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1657.png,3,065/I,4,7,2025-06-13,24.0,70,Cloudy 100%
+1658,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1658.png,3,065/I,4,G,2025-06-13,21.0,60,Cloudy 100%
+1659,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1659.png,3,065/I,3,2,2025-06-13,28.0,50,Cloudy 100%
+1660,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1660.png,3,065/I,2,3,2025-06-13,18.0,60,Cloudy 100%
+1661,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1661.png,3,065/III,3,1,2025-06-13,26.0,50,Cloudy 100%
+1662,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1662.png,3,065/III,3,5,2025-06-13,32.0,50,Cloudy 100%
+1663,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1663.png,3,065/III,1,G,2025-06-13,20.0,50,Cloudy 100%
+1664,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1664.png,3,065/II,1,4,2025-06-13,20.0,55,Cloudy 100%
+1665,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1665.png,3,065/II,2,3,2025-06-13,14.0,60,Cloudy 100%
+1666,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1666.png,3,065/II,3,G,2025-06-13,23.0,35,Cloudy 100%
+1667,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1667.png,3,065/IV,7,11,2025-06-13,22.0,45,Cloudy 100%
+1668,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1668.png,3,065/IV,7,G,2025-06-13,20.0,60,Cloudy 100%
+1669,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1669.png,3,065/IV,5,2,2025-06-13,17.0,65,Cloudy 100%
+1670,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1670.png,3,065/IV,4,3,2025-06-13,22.0,50,Cloudy 100%
+1671,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1671.png,3,028/IV,2,8,2025-06-13,24.0,50,Cloudy 100%
+1672,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1672.png,3,028/IV,3,G,2025-06-13,24.0,50,Cloudy 100%
+1673,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1673.png,3,028/IV,4,5,2025-06-13,38.0,40,Cloudy 100%
+1674,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1674.png,3,028/III,1,7,2025-06-13,24.0,40,Cloudy 100%
+1675,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1675.png,3,028/III,1,5,2025-06-13,17.0,40,Cloudy 100%
+1676,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1676.png,3,028/III,2,7,2025-06-13,21.0,40,Cloudy 100%
+1677,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1677.png,3,028/III,3,2,2025-06-13,20.0,41,Cloudy 100%
+1678,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1678.png,3,028/III,4,2,2025-06-13,21.0,40,Cloudy 100%
+1679,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1679.png,3,028/II,3,4,2025-06-13,24.0,40,Cloudy 100%
+1680,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1680.png,3,028/II,1,G,2025-06-13,19.0,40,Cloudy 100%
+1681,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1681.png,3,028/II,2,1,2025-06-13,23.0,30,Cloudy 100%
+1682,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1682.png,3,028/I,1,1,2025-06-13,25.0,30,Cloudy 100%
+1683,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1683.png,3,028/I,2,1,2025-06-13,21.0,30,Cloudy 100%
+1684,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1684.png,3,028/I,2,3,2025-06-13,29.0,30,Cloudy 100%
+1685,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1685.png,3,028/I,3,,2025-06-13,37.0,30,Cloudy 100%
+1686,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1686.png,3,065/I,2,3,2025-06-17,24.0,50,Cloudy 100%
+1687,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1687.png,3,065/I,3,2,2025-06-17,28.0,50,Cloudy 100%
+1688,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1688.png,3,065/I,4,7,2025-06-17,25.0,50,Cloudy 100%
+1689,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1689.png,3,065/I,4,G,2025-06-17,18.0,45,Cloudy 100%
+1690,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1690.png,3,065/II,3,G,2025-06-17,23.0,55,Cloudy 100%
+1691,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1691.png,3,065/II,2,3,2025-06-17,16.0,30,Cloudy 100%
+1692,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1692.png,3,065/II,1,4,2025-06-17,18.0,35,Cloudy 100%
+1693,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1693.png,3,065/III,1,G,2025-06-17,15.0,92,Cloudy 100%
+1694,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1694.png,3,065/III,3,5,2025-06-17,29.0,40,Partly cloudy (50%)
+1695,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1695.png,3,065/III,3,1,2025-06-17,30.0,40,Partly cloudy (50%)
+1696,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1696.png,3,065/IV,7,11,2025-06-17,21.0,45,Partly cloudy (50%)
+1697,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1697.png,3,065/IV,7,G,2025-06-17,21.0,40,Partly cloudy (50%)
+1698,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1698.png,3,065/IV,5,2,2025-06-17,17.0,60,Partly cloudy (50%)
+1699,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1699.png,3,065/IV,4,3,2025-06-17,18.0,60,Partly cloudy (50%)
+1700,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1700.png,3,028/IV,2,8,2025-06-17,23.0,40,Partly cloudy (50%)
+1701,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1701.png,3,028/IV,3,G,2025-06-17,26.0,50,Partly cloudy (50%)
+1702,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1702.png,3,028/IV,4,5,2025-06-17,32.0,35,Partly cloudy (50%)
+1703,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1703.png,3,028/II,1,G,2025-06-17,18.0,30,Partly cloudy (50%)
+1704,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1704.png,3,028/II,2,1,2025-06-17,24.0,30,Partly cloudy (50%)
+1705,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1705.png,3,028/II,3,4,2025-06-17,22.0,35,Partly cloudy (50%)
+1706,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1706.png,3,028/III,4,2,2025-06-17,24.0,40,Partly cloudy (50%)
+1707,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1707.png,3,028/III,3,2,2025-06-17,16.0,30,Partly cloudy (50%)
+1708,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1708.png,3,028/III,2,7,2025-06-17,17.0,30,Partly cloudy (50%)
+1709,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1709.png,3,028/III,1,5,2025-06-17,17.0,60,Partly cloudy (50%)
+1710,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1710.png,3,028/III,1,7,2025-06-17,17.0,35,Partly cloudy (50%)
+1711,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1711.png,3,028/I,1,1,2025-06-17,23.0,30,Partly cloudy (50%)
+1713,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1713.png,3,028/I,2,1,2025-06-17,22.0,35,Partly cloudy (50%)
+1714,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1714.png,3,028/I,2,3,2025-06-17,24.0,31,Partly cloudy (50%)
+1715,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1715.png,3,028/I,3,,2025-06-17,,25,Partly cloudy (50%)
+1733,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1733.png,3,065/IV,7,G,2025-06-19,18.0,108,Partly cloudy (80%)
+1734,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1734.png,3,065/IV,7,11,2025-06-19,16.0,95,Partly cloudy (80%)
+1735,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1735.png,3,065/IV,5,2,2025-06-19,12.0,100,Partly cloudy (80%)
+1736,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1736.png,3,065/II,2,3,2025-06-19,14.0,30,Partly cloudy (80%)
+1737,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1737.png,3,065/III,1,G,2025-06-19,17.0,40,Partly cloudy (80%)
+1738,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1738.png,3,065/III,3,1,2025-06-19,23.0,40,Partly cloudy (80%)
+1739,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1739.png,3,065/I,3,2,2025-06-19,28.0,45,Partly cloudy (80%)
+1740,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1740.png,3,028/III,4,2,2025-06-19,21.0,30,Partly cloudy (80%)
+1741,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1741.png,3,028/III,3,2,2025-06-19,19.0,40,Partly cloudy (80%)
+1742,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1742.png,3,028/III,2,7,2025-06-19,16.0,35,Partly cloudy (80%)
+1743,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1743.png,3,028/III,1,5,2025-06-19,14.0,60,Partly cloudy (80%)
+1744,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1744.png,3,028/III,1,7,2025-06-19,17.0,60,Partly cloudy (80%)
+1745,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1745.png,3,028/II,2,1,2025-06-19,26.0,80,Partly cloudy (80%)
+1746,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1746.png,3,028/II,3,4,2025-06-19,19.0,55,Partly cloudy (80%)
+1747,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1747.png,3,028/I,2,1,2025-06-19,22.0,75,Partly cloudy (80%)
+1748,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1748.png,3,028/I,2,3,2025-06-19,26.0,40,Partly cloudy (80%)
+1749,Alternaria_3rd_trial,../data/raw/rgb/rgb\Alternaria_3rd_trial\1749.png,3,028/I,1,1,2025-06-19,22.0,40,Partly cloudy (80%)
+1802,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1802.png,4,K/I,3,G,2025-07-08,23.0,15,Cloudy 100%
+1803,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1803.png,4,K/I,3,G,2025-07-08,23.0,15,Cloudy 100%
+1804,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1804.png,4,K/I,3,7,2025-07-08,23.0,12,Cloudy 100%
+1805,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1805.png,4,K/I,4,8,2025-07-08,25.0,12,Cloudy 100%
+1806,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1806.png,4,K/II,4,7,2025-07-08,24.0,12,Cloudy 100%
+1807,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1807.png,4,K/II,4,3,2025-07-08,22.0,12,Cloudy 100%
+1808,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1808.png,4,K/II,5,G,2025-07-08,27.0,20,Cloudy 100%
+1809,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1809.png,4,K/III,A8,G,2025-07-08,26.0,15,Cloudy 100%
+1810,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1810.png,4,K/III,A8,7,2025-07-08,22.0,20,Cloudy 100%
+1811,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1811.png,4,K/II,5,G,2025-07-09,26.0,30,Cloudy 100%
+1812,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1812.png,4,K/II,4,7,2025-07-09,24.0,20,Cloudy 100%
+1813,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1813.png,4,K/II,4,3,2025-07-09,24.0,20,Cloudy 100%
+1814,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1814.png,4,K/I,4,8,2025-07-09,26.0,25,Cloudy 100%
+1815,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1815.png,4,K/I,3,7,2025-07-09,27.0,25,Cloudy 100%
+1816,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1816.png,4,K/I,3,G,2025-07-09,26.0,25,Cloudy 100%
+1817,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1817.png,4,K/III,A8,"7,G",2025-07-09,33.0,40,Cloudy 100%
+1881,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1881.png,4,K/I,3,7,2025-07-15,23.0,25,Partly cloudy (20%)
+1882,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1882.png,4,K/I,3,G,2025-07-15,23.0,30,Partly cloudy (20%)
+1883,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1883.png,4,K/I,4,8,2025-07-15,23.0,30,Partly cloudy (20%)
+1884,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1884.png,4,K/II,4,7,2025-07-15,19.0,25,Partly cloudy (20%)
+1885,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1885.png,4,K/II,4,3,2025-07-15,22.0,23,Partly cloudy (20%)
+1886,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1886.png,4,K/II,5,G,2025-07-15,19.0,25,Partly cloudy (20%)
+1887,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1887.png,4,K/III,P8,G,2025-07-15,24.0,25,Partly cloudy (20%)
+1888,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1888.png,4,K/III,P5,G,2025-07-15,17.0,25,Partly cloudy (20%)
+1921,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1921.png,4,K/II,5,G,2025-07-18,21.0,30,Partly cloudy (90%)
+1922,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1922.png,4,K/II,4,7,2025-07-18,22.0,35,Partly cloudy (90%)
+1923,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1923.png,4,K/II,4,3,2025-07-18,22.0,35,Partly cloudy (90%)
+1924,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1924.png,4,K/I,4,8,2025-07-18,22.0,20,Partly cloudy (90%)
+1925,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1925.png,4,K/I,3,7,2025-07-18,24.0,35,Partly cloudy (90%)
+1926,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1926.png,4,K/I,3,G,2025-07-18,21.0,40,Partly cloudy (90%)
+1927,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1927.png,4,K/III,P8,G,2025-07-18,20.0,40,Partly cloudy (90%)
+1928,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1928.png,4,K/III,P5,G,2025-07-18,22.0,85,Partly cloudy (90%)
+1961,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1961.png,4,K/I,3,G,2025-07-22,24.0,15,Partly cloudy (40%)
+1962,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1962.png,4,K/I,3,7,2025-07-22,22.0,20,Partly cloudy (40%)
+1963,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1963.png,4,K/I,4,8,2025-07-22,24.0,35,Partly cloudy (40%)
+1964,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1964.png,4,K/II,4,3,2025-07-22,24.0,30,Partly cloudy (40%)
+1965,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1965.png,4,K/II,4,7,2025-07-22,22.0,20,Partly cloudy (40%)
+1966,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1966.png,4,K/II,5,G,2025-07-22,23.0,35,Partly cloudy (40%)
+1967,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1967.png,4,K/III,P5,G,2025-07-22,30.0,50,Partly cloudy (40%)
+1968,Alternaria_4th_control,../data/raw/rgb/rgb\Alternaria_4th_control\1968.png,4,K/III,P8,G,2025-07-22,31.0,15,Partly cloudy (40%)
+1754,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1754.png,4,028/I,2,7,2025-07-04,27.0,62,Sunny 100%
+1755,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1755.png,4,028/I,3,4,2025-07-04,30.0,40,Sunny 100%
+1756,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1756.png,4,028/I,3,G,2025-07-04,23.0,45,Sunny 100%
+1757,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1757.png,4,028/II,3,7,2025-07-04,19.0,45,Sunny 100%
+1758,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1758.png,4,028/II,2,G,2025-07-04,22.0,45,Sunny 100%
+1759,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1759.png,4,028/II,1,3,2025-07-04,20.0,45,Sunny 100%
+1760,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1760.png,4,028/III,2,5,2025-07-04,26.0,35,Sunny 100%
+1761,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1761.png,4,028/III,3,4,2025-07-04,25.0,40,Sunny 100%
+1762,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1762.png,4,028/III,3,1,2025-07-04,21.0,40,Sunny 100%
+1763,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1763.png,4,028/IV,4,4,2025-07-04,27.0,35,Sunny 100%
+1764,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1764.png,4,028/IV,2,G,2025-07-04,20.0,110,Cloudy 100%
+1765,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1765.png,4,028/IV,3,3,2025-07-04,24.0,25,Cloudy 100%
+1766,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1766.png,4,065/III,4,8,2025-07-04,20.0,30,Cloudy 100%
+1767,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1767.png,4,065/III,3,1,2025-07-04,19.0,70,Cloudy 100%
+1768,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1768.png,4,065/III,2,1,2025-07-04,24.0,50,Cloudy 100%
+1769,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1769.png,4,065/IV,1,1,2025-07-04,17.0,30,Cloudy 100%
+1770,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1770.png,4,065/IV,2,1,2025-07-04,19.0,60,Cloudy 100%
+1771,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1771.png,4,065/IV,3,2,2025-07-04,25.0,75,Cloudy 100%
+1772,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1772.png,4,065/I,3,4,2025-07-04,28.0,30,Cloudy 100%
+1773,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1773.png,4,065/I,2,G,2025-07-04,18.0,105,Cloudy 100%
+1774,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1774.png,4,065/I,1,2,2025-07-04,18.0,30,Cloudy 100%
+1775,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1775.png,4,065/II,2,3,2025-07-04,19.0,141,Cloudy 100%
+1776,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1776.png,4,065/II,3,4,2025-07-04,26.0,25,Cloudy 100%
+1777,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1777.png,4,065/II,3,3,2025-07-04,25.0,75,Cloudy 100%
+1778,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1778.png,4,028/I,3,G,2025-07-07,21.0,70,Cloudy 100%
+1779,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1779.png,4,028/I,3,4,2025-07-07,32.0,60,Cloudy 100%
+1780,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1780.png,4,028/I,2,7,2025-07-07,27.0,78,Cloudy 100%
+1781,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1781.png,4,028/II,1,3,2025-07-07,22.0,70,Cloudy 100%
+1782,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1782.png,4,028/II,2,G,2025-07-07,22.0,65,Cloudy 100%
+1783,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1783.png,4,028/II,3,7,2025-07-07,20.0,75,Cloudy 100%
+1784,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1784.png,4,028/III,3,4,2025-07-07,31.0,85,Cloudy 100%
+1785,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1785.png,4,028/III,3,1,2025-07-07,20.0,90,Cloudy 100%
+1786,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1786.png,4,028/III,2,5,2025-07-07,21.0,80,Cloudy 100%
+1787,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1787.png,4,028/IV,2,G,2025-07-07,18.0,65,Cloudy 100%
+1788,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1788.png,4,028/IV,4,4,2025-07-07,28.0,75,Cloudy 100%
+1789,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1789.png,4,028/IV,3,3,2025-07-07,26.0,85,Cloudy 100%
+1790,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1790.png,4,065/III,2,1,2025-07-07,22.0,110,Cloudy 100%
+1791,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1791.png,4,065/III,3,1,2025-07-07,17.0,115,Cloudy 100%
+1792,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1792.png,4,065/III,4,8,2025-07-07,22.0,90,Cloudy 100%
+1793,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1793.png,4,065/IV,3,2,2025-07-07,22.0,60,Cloudy 100%
+1794,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1794.png,4,065/IV,2,1,2025-07-07,16.0,95,Cloudy 100%
+1795,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1795.png,4,065/IV,1,1,2025-07-07,16.0,100,Cloudy 100%
+1796,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1796.png,4,065/I,1,2,2025-07-07,19.0,100,Cloudy 100%
+1797,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1797.png,4,065/I,2,G,2025-07-07,17.0,55,Cloudy 100%
+1798,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1798.png,4,065/I,3,4,2025-07-07,32.0,45,Cloudy 100%
+1799,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1799.png,4,065/II,3,4,2025-07-07,26.0,65,Cloudy 100%
+1800,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1800.png,4,065/II,3,3,2025-07-07,26.0,65,Cloudy 100%
+1801,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1801.png,4,065/II,2,3,2025-07-07,18.0,60,Cloudy 100%
+1818,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1818.png,4,028/I,4,6,2025-07-10,20.0,105,Cloudy 100%
+1819,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1819.png,4,028/I,3,5,2025-07-10,28.0,70,Cloudy 100%
+1820,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1820.png,4,028/I,3,G,2025-07-10,21.0,85,Cloudy 100%
+1821,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1821.png,4,028/I,2,7,2025-07-10,25.0,88,Cloudy 100%
+1822,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1822.png,4,028/I,1,2,2025-07-10,17.0,95,Cloudy 100%
+1823,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1823.png,4,028/II,1,8,2025-07-10,18.0,55,Cloudy 100%
+1824,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1824.png,4,028/II,1,3,2025-07-10,22.0,65,Cloudy 100%
+1825,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1825.png,4,028/II,2,G,2025-07-10,21.0,58,Cloudy 100%
+1826,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1826.png,4,028/II,3,7,2025-07-10,23.0,67,Cloudy 100%
+1827,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1827.png,4,028/IV,2,2,2025-07-10,18.0,88,Cloudy 100%
+1828,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1828.png,4,028/IV,4,4,2025-07-10,29.0,95,Cloudy 100%
+1829,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1829.png,4,028/IV,4,1,2025-07-10,14.0,120,Cloudy 100%
+1830,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1830.png,4,028/IV,3,3,2025-07-10,26.0,56,Cloudy 100%
+1831,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1831.png,4,028/IV,5,8,2025-07-10,20.0,45,Cloudy 100%
+1832,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1832.png,4,028/III,2,5,2025-07-10,20.0,40,Cloudy 100%
+1833,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1833.png,4,028/III,3,4,2025-07-10,26.0,38,Cloudy 100%
+1834,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1834.png,4,028/III,3,7,2025-07-10,20.0,45,Cloudy 100%
+1835,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1835.png,4,065/IV,3,2,2025-07-10,22.0,40,Cloudy 100%
+1836,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1836.png,4,065/IV,2,1,2025-07-10,16.0,60,Cloudy 100%
+1837,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1837.png,4,065/IV,1,1,2025-07-10,15.0,60,Cloudy 100%
+1838,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1838.png,4,065/III,2,1,2025-07-10,22.0,75,Cloudy 100%
+1839,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1839.png,4,065/III,3,1,2025-07-10,16.0,110,Cloudy 100%
+1840,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1840.png,4,065/III,4,8,2025-07-10,20.0,70,Cloudy 100%
+1841,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1841.png,4,065/II,2,1,2025-07-10,19.0,95,Cloudy 100%
+1842,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1842.png,4,065/II,3,4,2025-07-10,26.0,80,Cloudy 100%
+1843,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1843.png,4,065/II,3,3,2025-07-10,27.0,100,Cloudy 100%
+1844,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1844.png,4,065/II,4,G,2025-07-10,21.0,100,Cloudy 100%
+1845,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1845.png,4,065/I,1,2,2025-07-10,20.0,110,Cloudy 100%
+1846,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1846.png,4,065/I,2,G,2025-07-10,18.0,70,Cloudy 100%
+1847,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1847.png,4,065/I,3,3,2025-07-10,27.0,105,Cloudy 100%
+1848,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1848.png,4,065/I,4,G,2025-07-10,21.0,115,Cloudy 100%
+1849,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1849.png,4,028/I,4,6,2025-07-14,27.0,45,Sunny 100%
+1850,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1850.png,4,028/I,3,5,2025-07-14,27.0,45,Sunny 100%
+1851,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1851.png,4,028/I,3,G,2025-07-14,22.0,40,Sunny 100%
+1852,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1852.png,4,028/I,2,7,2025-07-14,26.0,60,Sunny 100%
+1853,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1853.png,4,028/I,1,2,2025-07-14,19.0,55,Sunny 100%
+1854,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1854.png,4,028/II,2,G,2025-07-14,21.0,50,Sunny 100%
+1855,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1855.png,4,028/II,1,8,2025-07-14,20.0,40,Sunny 100%
+1856,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1856.png,4,028/II,1,3,2025-07-14,22.0,40,Sunny 100%
+1857,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1857.png,4,028/II,3,7,2025-07-14,20.0,40,Sunny 100%
+1858,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1858.png,4,028/III,3,4,2025-07-14,26.0,40,Sunny 100%
+1859,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1859.png,4,028/III,3,7,2025-07-14,18.0,40,Sunny 100%
+1860,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1860.png,4,028/III,2,5,2025-07-14,21.0,35,Sunny 100%
+1861,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1861.png,4,028/IV,2,2,2025-07-14,15.0,40,Sunny 100%
+1862,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1862.png,4,028/IV,3,3,2025-07-14,22.0,40,Sunny 100%
+1863,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1863.png,4,028/IV,4,4,2025-07-14,28.0,35,Sunny 100%
+1864,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1864.png,4,028/IV,4,1,2025-07-14,13.0,40,Sunny 100%
+1865,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1865.png,4,028/IV,5,8,2025-07-14,18.0,25,Sunny 100%
+1866,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1866.png,4,065/IV,3,2,2025-07-14,24.0,25,Sunny 100%
+1867,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1867.png,4,065/IV,2,1,2025-07-14,17.0,30,Sunny 100%
+1868,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1868.png,4,065/IV,1,1,2025-07-14,16.0,25,Sunny 100%
+1869,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1869.png,4,065/III,2,1,2025-07-14,22.0,25,Sunny 100%
+1870,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1870.png,4,065/III,3,1,2025-07-14,14.0,25,Sunny 100%
+1871,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1871.png,4,065/III,4,8,2025-07-14,21.0,25,Sunny 100%
+1872,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1872.png,4,065/II,4,G,2025-07-14,18.0,30,Sunny 100%
+1873,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1873.png,4,065/II,2,1,2025-07-14,18.0,35,Sunny 100%
+1874,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1874.png,4,065/II,3,3,2025-07-14,21.0,30,Sunny 100%
+1875,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1875.png,4,065/II,3,4,2025-07-14,21.0,30,Sunny 100%
+1876,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1876.png,4,065/I,1,2,2025-07-14,18.0,25,Sunny 100%
+1877,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1877.png,4,065/I,2,G,2025-07-14,17.0,25,Sunny 100%
+1878,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1878.png,4,065/I,1,2,2025-07-14,19.0,35,Sunny 100%
+1879,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1879.png,4,065/I,3,3,2025-07-14,21.0,30,Sunny 100%
+1880,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1880.png,4,065/I,4,G,2025-07-14,23.0,15,Sunny 100%
+1889,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1889.png,4,028/I,4,6,2025-07-17,18.0,50,Partly cloudy (99%)
+1890,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1890.png,4,028/I,3,5,2025-07-17,29.0,45,Partly cloudy (99%)
+1891,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1891.png,4,028/I,3,G,2025-07-17,19.0,40,Partly cloudy (99%)
+1892,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1892.png,4,028/I,2,7,2025-07-17,25.0,40,Partly cloudy (99%)
+1893,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1893.png,4,028/I,1,2,2025-07-17,19.0,40,Partly cloudy (99%)
+1894,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1894.png,4,028/II,1,8,2025-07-17,18.0,36,Partly cloudy (99%)
+1895,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1895.png,4,028/II,1,3,2025-07-17,22.0,50,Partly cloudy (99%)
+1896,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1896.png,4,028/II,2,G,2025-07-17,21.0,40,Partly cloudy (99%)
+1897,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1897.png,4,028/II,3,7,2025-07-17,20.0,40,Partly cloudy (99%)
+1898,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1898.png,4,028/II,3,G,2025-07-17,23.0,25,Partly cloudy (99%)
+1899,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1899.png,4,028/III,2,5,2025-07-17,20.0,35,Partly cloudy (99%)
+1900,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1900.png,4,028/III,3,4,2025-07-17,26.0,35,Partly cloudy (99%)
+1901,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1901.png,4,028/III,3,7,2025-07-17,22.0,40,Partly cloudy (99%)
+1902,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1902.png,4,028/IV,2,2,2025-07-17,18.0,56,Partly cloudy (99%)
+1903,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1903.png,4,028/IV,3,3,2025-07-17,23.0,35,Partly cloudy (99%)
+1904,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1904.png,4,028/IV,4,4,2025-07-17,27.0,35,Partly cloudy (99%)
+1905,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1905.png,4,028/IV,5,8,2025-07-17,19.0,40,Partly cloudy (99%)
+1906,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1906.png,4,028/IV,6,10,2025-07-17,21.0,40,Partly cloudy (99%)
+1907,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1907.png,4,065/IV,3,2,2025-07-17,23.0,35,Partly cloudy (99%)
+1908,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1908.png,4,065/IV,2,1,2025-07-17,18.0,35,Partly cloudy (99%)
+1909,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1909.png,4,065/IV,1,1,2025-07-17,13.0,35,Partly cloudy (99%)
+1910,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1910.png,4,065/III,2,1,2025-07-17,25.0,40,Partly cloudy (50%)
+1911,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1911.png,4,065/III,3,1,2025-07-17,14.0,40,Partly cloudy (50%)
+1912,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1912.png,4,065/III,4,8,2025-07-17,19.0,45,Partly cloudy (50%)
+1913,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1913.png,4,065/I,1,2,2025-07-17,20.0,80,Partly cloudy (50%)
+1914,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1914.png,4,065/I,2,G,2025-07-17,18.0,50,Partly cloudy (50%)
+1915,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1915.png,4,065/I,3,3,2025-07-17,21.0,50,Partly cloudy (50%)
+1916,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1916.png,4,065/I,4,G,2025-07-17,23.0,55,Partly cloudy (50%)
+1917,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1917.png,4,065/II,4,G,2025-07-17,21.0,40,Partly cloudy (50%)
+1918,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1918.png,4,065/II,3,3,2025-07-17,18.0,65,Partly cloudy (50%)
+1919,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1919.png,4,065/II,3,4,2025-07-17,19.0,50,Partly cloudy (50%)
+1920,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1920.png,4,065/II,2,1,2025-07-17,18.0,55,Partly cloudy (50%)
+1929,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1929.png,4,028/I,4,6,2025-07-21,20.0,80,Partly cloudy (75%)
+1930,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1930.png,4,028/I,3,5,2025-07-21,29.0,50,Partly cloudy (75%)
+1931,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1931.png,4,028/I,3,G,2025-07-21,20.0,40,Partly cloudy (75%)
+1932,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1932.png,4,028/I,2,7,2025-07-21,23.0,45,Partly cloudy (75%)
+1933,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1933.png,4,028/I,1,2,2025-07-21,18.0,30,Partly cloudy (75%)
+1934,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1934.png,4,028/II,1,8,2025-07-21,17.0,55,Partly cloudy (75%)
+1935,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1935.png,4,028/II,1,3,2025-07-21,21.0,60,Partly cloudy (75%)
+1936,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1936.png,4,028/II,2,G,2025-07-21,20.0,45,Partly cloudy (75%)
+1937,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1937.png,4,028/II,3,G,2025-07-21,19.0,25,Partly cloudy (75%)
+1938,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1938.png,4,028/II,3,7,2025-07-21,22.0,45,Partly cloudy (75%)
+1939,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1939.png,4,028/III,2,5,2025-07-21,20.0,50,Partly cloudy (75%)
+1940,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1940.png,4,028/III,3,4,2025-07-21,26.0,30,Partly cloudy (75%)
+1941,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1941.png,4,028/III,3,7,2025-07-21,19.0,25,Partly cloudy (75%)
+1942,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1942.png,4,028/IV,2,2,2025-07-21,17.0,45,Partly cloudy (75%)
+1943,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1943.png,4,028/IV,3,3,2025-07-21,23.0,65,Partly cloudy (75%)
+1944,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1944.png,4,028/IV,4,4,2025-07-21,27.0,90,Partly cloudy (75%)
+1945,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1945.png,4,028/IV,5,8,2025-07-21,18.0,85,Partly cloudy (75%)
+1946,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1946.png,4,028/IV,6,10,2025-07-21,22.0,65,Partly cloudy (75%)
+1947,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1947.png,4,065/IV,3,2,2025-07-21,21.0,60,Partly cloudy (75%)
+1948,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1948.png,4,065/IV,2,1,2025-07-21,19.0,65,Partly cloudy (75%)
+1949,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1949.png,4,065/IV,1,1,2025-07-21,14.0,70,Partly cloudy (75%)
+1950,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1950.png,4,065/III,2,1,2025-07-21,22.0,30,Partly cloudy (75%)
+1951,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1951.png,4,065/III,3,1,2025-07-21,14.0,25,Partly cloudy (75%)
+1952,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1952.png,4,065/III,4,8,2025-07-21,19.0,30,Partly cloudy (75%)
+1953,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1953.png,4,065/II,4,G,2025-07-21,21.0,30,Partly cloudy (75%)
+1954,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1954.png,4,065/II,3,3,2025-07-21,19.0,25,Partly cloudy (75%)
+1955,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1955.png,4,065/II,3,4,2025-07-21,19.0,30,Partly cloudy (75%)
+1956,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1956.png,4,065/II,2,1,2025-07-21,17.0,25,Partly cloudy (75%)
+1957,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1957.png,4,065/I,1,2,2025-07-21,17.0,25,Partly cloudy (75%)
+1958,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1958.png,4,065/I,2,G,2025-07-21,18.0,20,Partly cloudy (75%)
+1959,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1959.png,4,065/I,3,3,2025-07-21,21.0,25,Partly cloudy (75%)
+1960,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1960.png,4,065/I,4,G,2025-07-21,22.0,20,Partly cloudy (75%)
+1970,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1970.png,4,028/I,1,2,2025-07-24,19.0,40,Partly cloudy (50%)
+1971,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1971.png,4,028/I,2,7,2025-07-24,21.0,55,Partly cloudy (50%)
+1972,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1972.png,4,028/I,3,5,2025-07-24,28.0,40,Partly cloudy (50%)
+1973,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1973.png,4,028/I,3,G,2025-07-24,21.0,50,Partly cloudy (50%)
+1974,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1974.png,4,028/I,4,6,2025-07-24,20.0,50,Partly cloudy (50%)
+1975,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1975.png,4,028/II,3,G,2025-07-24,19.0,50,Partly cloudy (50%)
+1976,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1976.png,4,028/II,3,7,2025-07-24,20.0,55,Partly cloudy (50%)
+1977,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1977.png,4,028/II,2,G,2025-07-24,21.0,45,Partly cloudy (50%)
+1978,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1978.png,4,028/II,1,8,2025-07-24,19.0,30,Partly cloudy (50%)
+1979,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1979.png,4,028/II,1,3,2025-07-24,22.0,50,Partly cloudy (50%)
+1980,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1980.png,4,028/III,3,7,2025-07-24,21.0,45,Partly cloudy (50%)
+1981,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1981.png,4,028/III,3,4,2025-07-24,25.0,25,Partly cloudy (50%)
+1982,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1982.png,4,028/III,2,5,2025-07-24,21.0,35,Partly cloudy (50%)
+1983,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1983.png,4,028/IV,2,2,2025-07-24,16.0,35,Partly cloudy (50%)
+1984,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1984.png,4,028/IV,3,3,2025-07-24,22.0,45,Partly cloudy (50%)
+1985,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1985.png,4,028/IV,4,4,2025-07-24,25.0,40,Partly cloudy (50%)
+1986,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1986.png,4,028/IV,5,8,2025-07-24,22.0,45,Partly cloudy (50%)
+1987,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1987.png,4,028/IV,6,10,2025-07-24,16.0,45,Partly cloudy (50%)
+1988,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1988.png,4,065/I,4,G,2025-07-24,24.0,40,Partly cloudy (50%)
+1989,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1989.png,4,065/I,3,3,2025-07-24,22.0,35,Partly cloudy (50%)
+1990,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1990.png,4,065/I,2,G,2025-07-24,15.0,35,Partly cloudy (50%)
+1991,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1991.png,4,065/I,1,2,2025-07-24,19.0,30,Partly cloudy (50%)
+1992,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1992.png,4,065/II,4,G,2025-07-24,19.0,25,Partly cloudy (50%)
+1993,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1993.png,4,065/II,3,3,2025-07-24,17.0,30,Partly cloudy (50%)
+1994,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1994.png,4,065/II,3,4,2025-07-24,17.0,35,Partly cloudy (50%)
+1995,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1995.png,4,065/II,2,1,2025-07-24,16.0,35,Partly cloudy (50%)
+1996,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1996.png,4,065/III,2,1,2025-07-24,22.0,25,Partly cloudy (50%)
+1997,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1997.png,4,065/III,3,1,2025-07-24,14.0,25,Partly cloudy (50%)
+1998,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1998.png,4,065/III,4,8,2025-07-24,18.0,25,Partly cloudy (50%)
+1999,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\1999.png,4,065/IV,3,2,2025-07-24,20.0,20,Partly cloudy (50%)
+2000,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\2000.png,4,065/IV,2,1,2025-07-24,17.0,30,Partly cloudy (50%)
+2001,Alternaria_4th_trial,../data/raw/rgb/rgb\Alternaria_4th_trial\2001.png,4,065/IV,1,1,2025-07-24,14.0,25,Partly cloudy (50%)
+2018,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2018.png,5,K/II,4,3,2025-07-30,23.0,55,Cloudy 100%
+2019,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2019.png,5,K/II,4,7,2025-07-30,21.0,55,Cloudy 100%
+2020,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2020.png,5,K/II,5,G,2025-07-30,21.0,75,Cloudy 100%
+2021,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2021.png,5,K/I,4,8,2025-07-30,24.0,55,Cloudy 100%
+2022,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2022.png,5,K/I,3,G,2025-07-30,23.0,35,Cloudy 100%
+2023,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2023.png,5,K/I,3,7,2025-07-30,24.0,45,Cloudy 100%
+2024,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2024.png,5,K/III,P2/2,G,2025-07-30,26.0,40,Cloudy 100%
+2025,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2025.png,5,K/III,P3/1,G,2025-07-30,22.0,35,Cloudy 100%
+2026,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2026.png,5,K/III,1,10,2025-07-30,29.0,70,Cloudy 100%
+2050,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2050.png,5,K/III,P3/1,G,2025-08-01,18.0,10,Partly cloudy (90%)
+2051,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2051.png,5,K/III,1,10,2025-08-01,24.0,8,Partly cloudy (90%)
+2052,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2052.png,5,K/III,P2/2,G,2025-08-01,22.0,15,Partly cloudy (90%)
+2053,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2053.png,5,K/I,3,G,2025-08-01,21.0,20,Partly cloudy (90%)
+2054,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2054.png,5,K/I,3,7,2025-08-01,22.0,20,Partly cloudy (90%)
+2055,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2055.png,5,K/I,4,8,2025-08-01,22.0,15,Partly cloudy (90%)
+2056,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2056.png,5,K/II,4,3,2025-08-01,21.0,12,Partly cloudy (90%)
+2057,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2057.png,5,K/II,4,7,2025-08-01,19.0,15,Partly cloudy (90%)
+2058,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2058.png,5,K/II,5,G,2025-08-01,18.0,10,Partly cloudy (90%)
+2082,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2082.png,5,K/III,P2/2,G,2025-08-07,23.0,7,Partly cloudy (40%)
+2083,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2083.png,5,K/III,P3/1,G,2025-08-07,20.0,8,Partly cloudy (40%)
+2084,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2084.png,5,K/III,1,10,2025-08-07,28.0,6,Partly cloudy (40%)
+2108,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2108.png,5,K/II,4,7,2025-08-07,22.0,18,Partly cloudy (80%)
+2109,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2109.png,5,K/II,4,3,2025-08-07,22.0,20,Partly cloudy (80%)
+2110,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2110.png,5,K/II,5,G,2025-08-07,19.0,25,Partly cloudy (80%)
+2111,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2111.png,5,K/I,4,8,2025-08-07,22.0,20,Partly cloudy (80%)
+2112,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2112.png,5,K/I,3,G,2025-08-07,20.0,25,Partly cloudy (80%)
+2113,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2113.png,5,K/I,3,7,2025-08-07,21.0,30,Partly cloudy (80%)
+2114,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2114.png,5,K/III,P2/2,G,2025-08-13,21.0,70,Partly cloudy (20%)
+2115,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2115.png,5,K/III,P3/1,G,2025-08-13,18.0,70,Partly cloudy (20%)
+2116,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2116.png,5,K/III,1,10,2025-08-13,24.0,60,Partly cloudy (20%)
+2117,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2117.png,5,K/I,4,8,2025-08-13,23.0,60,Partly cloudy (20%)
+2118,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2118.png,5,K/I,3,G,2025-08-13,21.0,50,Partly cloudy (20%)
+2119,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2119.png,5,K/I,3,7,2025-08-13,22.0,40,Partly cloudy (20%)
+2120,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2120.png,5,K/II,4,3,2025-08-13,21.0,35,Partly cloudy (20%)
+2121,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2121.png,5,K/II,4,7,2025-08-13,20.0,40,Partly cloudy (20%)
+2122,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2122.png,5,K/II,5,G,2025-08-13,16.0,55,Partly cloudy (20%)
+2168,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2168.png,5,K/II,4,3,2025-08-25,26.0,50,Partly cloudy (80%)
+2169,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2169.png,5,K/II,4,7,2025-08-25,24.0,40,Partly cloudy (80%)
+2170,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2170.png,5,K/II,5,G,2025-08-25,19.0,60,Partly cloudy (80%)
+2171,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2171.png,5,K/III,P2/2,G,2025-08-25,18.0,60,Partly cloudy (80%)
+2172,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2172.png,5,K/III,P3/1,G,2025-08-25,20.0,55,Partly cloudy (80%)
+2173,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2173.png,5,K/III,1,10,2025-08-25,26.0,20,Partly cloudy (80%)
+2174,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2174.png,5,K/I,3,"7,G",2025-08-25,25.0,35,Partly cloudy (80%)
+2175,Alternaria_5th_control,../data/raw/rgb/rgb\Alternaria_5th_control\2175.png,5,K/I,4,8,2025-08-25,21.0,70,Partly cloudy (80%)
+2002,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2002.png,5,065/I,P2/2,G,2025-07-28,23.0,65,Cloudy 100%
+2003,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2003.png,5,065/I,P2/1,G,2025-07-28,18.0,65,Cloudy 100%
+2004,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2004.png,5,065/II,P1/2,G,2025-07-28,19.0,55,Cloudy 100%
+2005,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2005.png,5,065/II,P1/1,G,2025-07-28,19.0,70,Cloudy 100%
+2006,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2006.png,5,065/III,P2/2,G,2025-07-28,18.0,60,Cloudy 100%
+2007,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2007.png,5,065/III,P3/1,G,2025-07-28,18.0,65,Cloudy 100%
+2008,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2008.png,5,065/IV,P2/2,G,2025-07-28,19.0,50,Cloudy 100%
+2009,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2009.png,5,065/IV,P1/3,G,2025-07-28,20.0,55,Cloudy 100%
+2010,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2010.png,5,028/I,P2/3,3,2025-07-28,13.0,70,Cloudy 100%
+2011,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2011.png,5,028/I,P1/3,G,2025-07-28,18.0,95,Cloudy 100%
+2012,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2012.png,5,028/IV,P1/1,G,2025-07-28,17.0,100,Cloudy 100%
+2013,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2013.png,5,028/IV,P1/2,G,2025-07-28,24.0,45,Cloudy 100%
+2014,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2014.png,5,028/II,P3/1,G,2025-07-28,13.0,55,Cloudy 100%
+2015,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2015.png,5,028/II,P3/3,G,2025-07-28,14.0,35,Cloudy 100%
+2016,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2016.png,5,028/III,P2/2,G,2025-07-28,19.0,30,Cloudy 100%
+2017,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2017.png,5,028/III,1,5,2025-07-28,22.0,40,Cloudy 100%
+2027,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2027.png,5,065/I,P2/2,G,2025-07-31,26.0,55,Cloudy 100%
+2028,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2028.png,5,065/I,P2/1,G,2025-07-31,20.0,65,Cloudy 100%
+2029,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2029.png,5,065/II,P1/1,G,2025-07-31,21.0,70,Cloudy 100%
+2030,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2030.png,5,065/II,P1/2,G,2025-07-31,23.0,45,Cloudy 100%
+2031,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2031.png,5,065/III,P3/1,G,2025-07-31,17.0,50,Cloudy 100%
+2032,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2032.png,5,065/III,P2/2,G,2025-07-31,19.0,50,Cloudy 100%
+2033,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2033.png,5,065/III,P2/1,G,2025-07-31,15.0,55,Cloudy 100%
+2034,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2034.png,5,065/IV,P1/3,G,2025-07-31,19.0,45,Cloudy 100%
+2035,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2035.png,5,065/IV,P2/1,G,2025-07-31,12.0,55,Cloudy 100%
+2036,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2036.png,5,065/IV,P2/2,G,2025-07-31,17.0,40,Cloudy 100%
+2037,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2037.png,5,028/I,P2/3,3,2025-07-31,15.0,40,Cloudy 100%
+2038,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2038.png,5,028/I,P2/1,G,2025-07-31,12.0,45,Cloudy 100%
+2039,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2039.png,5,028/I,P1/3,G,2025-07-31,16.0,50,Cloudy 100%
+2040,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2040.png,5,028/IV,P2/2,G,2025-07-31,15.0,40,Cloudy 100%
+2041,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2041.png,5,028/IV,P1/2,G,2025-07-31,19.0,50,Cloudy 100%
+2042,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2042.png,5,028/IV,P1/1,G,2025-07-31,15.0,55,Cloudy 100%
+2043,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2043.png,5,028/II,P3/1,G,2025-07-31,12.0,65,Cloudy 100%
+2044,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2044.png,5,028/II,P3/3,G,2025-07-31,14.0,55,Cloudy 100%
+2046,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2046.png,5,028/II,P5/1,G,2025-07-31,15.0,45,Cloudy 100%
+2047,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2047.png,5,028/III,1,5,2025-07-31,26.0,35,Cloudy 100%
+2048,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2048.png,5,028/III,P2/3,G,2025-07-31,13.0,40,Cloudy 100%
+2049,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2049.png,5,028/III,P2/2,G,2025-07-31,22.0,35,Cloudy 100%
+2059,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2059.png,5,065/I,P2/2,G,2025-08-04,25.0,35,Partly cloudy (50%)
+2060,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2060.png,5,065/I,P2/1,G,2025-08-04,22.0,40,Partly cloudy (50%)
+2061,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2061.png,5,065/II,P1/2,G,2025-08-04,22.0,50,Partly cloudy (50%)
+2062,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2062.png,5,065/II,P1/1,G,2025-08-04,19.0,65,Partly cloudy (50%)
+2063,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2063.png,5,065/III,P3/1,G,2025-08-04,17.0,100,Partly cloudy (50%)
+2064,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2064.png,5,065/III,P2/2,G,2025-08-04,19.0,130,Partly cloudy (50%)
+2065,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2065.png,5,065/III,P2/1,G,2025-08-04,15.0,105,Partly cloudy (50%)
+2066,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2066.png,5,065/IV,P2/2,G,2025-08-04,20.0,65,Cloudy 100%
+2067,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2067.png,5,065/IV,P2/1,G,2025-08-04,12.0,70,Cloudy 100%
+2068,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2068.png,5,065/IV,P1/3,G,2025-08-04,20.0,175,Cloudy 100%
+2069,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2069.png,5,028/I,P2/3,3,2025-08-04,14.0,100,Cloudy 100%
+2070,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2070.png,5,028/I,P2/1,G,2025-08-04,14.0,95,Cloudy 100%
+2071,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2071.png,5,028/I,P1/3,G,2025-08-04,18.0,80,Cloudy 100%
+2072,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2072.png,5,028/IV,P2/2,G,2025-08-04,20.0,55,Cloudy 100%
+2073,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2073.png,5,028/IV,P1/2,G,2025-08-04,18.0,70,Cloudy 100%
+2075,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2075.png,5,028/IV,P1/1,G,2025-08-04,16.0,50,Cloudy 100%
+2076,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2076.png,5,028/II,P3/1,G,2025-08-04,11.0,85,Cloudy 100%
+2077,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2077.png,5,028/II,P3/3,G,2025-08-04,15.0,45,Cloudy 100%
+2078,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2078.png,5,028/II,P5/1,G,2025-08-04,15.0,45,Cloudy 100%
+2079,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2079.png,5,028/III,1,5,2025-08-04,25.0,40,Cloudy 100%
+2080,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2080.png,5,028/III,P2/3,G,2025-08-04,12.0,40,Cloudy 100%
+2081,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2081.png,5,028/III,P2/2,G,2025-08-04,21.0,35,Cloudy 100%
+2085,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2085.png,5,065/I,P2/2,G,2025-08-07,28.0,35,Partly cloudy (50%)
+2086,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2086.png,5,065/I,P2/1,G,2025-08-07,21.0,35,Partly cloudy (50%)
+2087,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2087.png,5,065/II,P1/2,G,2025-08-07,24.0,35,Partly cloudy (50%)
+2088,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2088.png,5,065/II,P1/2,2,2025-08-07,11.0,100,Partly cloudy (50%)
+2089,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2089.png,5,065/II,P1/1,G,2025-08-07,21.0,105,Partly cloudy (50%)
+2090,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2090.png,5,065/III,P3/1,G,2025-08-07,18.0,45,Partly cloudy (50%)
+2091,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2091.png,5,065/III,P2/2,G,2025-08-07,20.0,65,Partly cloudy (50%)
+2092,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2092.png,5,065/III,P2/1,G,2025-08-07,14.0,65,Partly cloudy (50%)
+2093,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2093.png,5,065/IV,P1/3,G,2025-08-07,20.0,70,Partly cloudy (50%)
+2094,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2094.png,5,065/IV,P2/1,G,2025-08-07,13.0,90,Partly cloudy (50%)
+2095,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2095.png,5,065/IV,P2/2,G,2025-08-07,18.0,65,Partly cloudy (50%)
+2096,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2096.png,5,028/I,P1/3,G,2025-08-07,18.0,90,Partly cloudy (50%)
+2097,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2097.png,5,028/I,P2/3,3,2025-08-07,14.0,110,Partly cloudy (50%)
+2098,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2098.png,5,028/I,P2/1,G,2025-08-07,15.0,95,Partly cloudy (50%)
+2099,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2099.png,5,028/IV,P1/1,G,2025-08-07,17.0,110,Partly cloudy (50%)
+2100,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2100.png,5,028/IV,P2/2,G,2025-08-07,17.0,135,Partly cloudy (50%)
+2101,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2101.png,5,028/IV,P1/2,G,2025-08-07,17.0,100,Partly cloudy (50%)
+2102,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2102.png,5,028/II,P3/1,G,2025-08-07,15.0,135,Partly cloudy (50%)
+2103,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2103.png,5,028/II,P3/3,G,2025-08-07,14.0,130,Partly cloudy (50%)
+2104,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2104.png,5,028/II,P5/1,G,2025-08-07,16.0,125,Partly cloudy (50%)
+2105,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2105.png,5,028/III,P2/3,G,2025-08-07,12.0,125,Partly cloudy (50%)
+2106,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2106.png,5,028/III,P2/2,G,2025-08-07,21.0,30,Partly cloudy (50%)
+2107,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2107.png,5,028/III,1,5,2025-08-07,25.0,55,Partly cloudy (50%)
+2123,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2123.png,5,065/I,P2/1,G,2025-08-14,22.0,45,Sunny 100%
+2124,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2124.png,5,065/I,P2/2,G,2025-08-14,25.0,50,Sunny 100%
+2125,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2125.png,5,065/II,P1/2,G,2025-08-14,23.0,35,Sunny 100%
+2126,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2126.png,5,065/II,P1/2,2,2025-08-14,13.0,43,Sunny 100%
+2127,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2127.png,5,065/II,P1/1,G,2025-08-14,21.0,45,Sunny 100%
+2128,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2128.png,5,065/III,P3/1,G,2025-08-14,20.0,47,Sunny 100%
+2129,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2129.png,5,065/III,P2/2,G,2025-08-14,19.0,45,Sunny 100%
+2130,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2130.png,5,065/III,P2/1,G,2025-08-14,17.0,50,Sunny 100%
+2131,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2131.png,5,065/IV,P2/2,G,2025-08-14,18.0,50,Sunny 100%
+2132,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2132.png,5,065/IV,P2/1,G,2025-08-14,12.0,50,Sunny 100%
+2133,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2133.png,5,065/IV,P1/3,G,2025-08-14,21.0,40,Sunny 100%
+2134,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2134.png,5,028/IV,P2/2,G,2025-08-14,18.0,40,Sunny 100%
+2135,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2135.png,5,028/IV,P1/2,G,2025-08-14,21.0,40,Sunny 100%
+2136,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2136.png,5,028/IV,P1/1,G,2025-08-14,16.0,40,Sunny 100%
+2137,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2137.png,5,028/I,P1/3,G,2025-08-14,17.0,40,Sunny 100%
+2138,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2138.png,5,028/I,P2/1,G,2025-08-14,15.0,40,Sunny 100%
+2139,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2139.png,5,028/I,P4/3,3,2025-08-14,19.0,30,Sunny 100%
+2140,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2140.png,5,028/III,P2/3,G,2025-08-14,13.0,50,Sunny 100%
+2141,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2141.png,5,028/III,1,5,2025-08-14,23.0,40,Sunny 100%
+2142,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2142.png,5,028/III,P2/2,G,2025-08-14,21.0,40,Sunny 100%
+2143,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2143.png,5,028/II,P3/1,G,2025-08-14,18.0,35,Sunny 100%
+2144,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2144.png,5,028/II,P3/3,G,2025-08-14,13.0,45,Sunny 100%
+2145,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2145.png,5,028/II,P5/1,G,2025-08-14,15.0,35,Sunny 100%
+2146,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2146.png,5,028/II,P5/1,2,2025-08-14,16.0,35,Sunny 100%
+2176,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2176.png,5,028/II,P5/1,G,2025-08-25,19.0,60,Partly cloudy (80%)
+2177,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2177.png,5,028/II,P5/1,2,2025-08-25,19.0,220,Partly cloudy (80%)
+2178,Alternaria_5th_trial,../data/raw/rgb/rgb\Alternaria_5th_trial\2178.png,5,028/III,1,5,2025-08-25,25.0,100,Partly cloudy (80%)
