@@ -1,18 +1,17 @@
 .metric-card {
-  background: #ffffff;
-  border: 1px solid #e1e9e3;
-  border-radius: 18px;
-  padding: 24px;
+background: #19372b;
+border: 1px solid #315343;
+border-radius: 16px;
+padding: 20px;
 }
-
 .metric-label {
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 1.5px;
-  color: #718178;
+  color: #9aafa3;
 }
-
 .metric-value {
   margin-top: 12px;
-  font-size: 30px;
-  color: #183b2d;
+  font-size: 27px;
+  font-weight: 700;
+  color: #80cba0;
 }

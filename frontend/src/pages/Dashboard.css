@@ -1,0 +1,235 @@
+.farm-dashboard {
+  color: #e8f1eb;
+}
+.farm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+.farm-header h1 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+.farm-header p {
+  color: #9aafa3;
+  font-size: 13px;
+}
+.farm-eyebrow {
+  color: #70b991;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.farm-status {
+  color: #72c995;
+  font-size: 11px;
+}
+.farm-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 22px;
+}
+.farm-content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.6fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+.field-details,
+.field-map-panel,
+.farm-overview,
+.ai-insights {
+  background: #19372b;
+  border: 1px solid #315343;
+  border-radius: 16px;
+  padding: 20px;
+}
+.field-details h2,
+.field-map-panel h2,
+.farm-overview h2 {
+  margin: 12px 0;
+  font-size: 19px;
+}
+.stress-score {
+  font-size: 42px;
+  font-weight: 700;
+  color: #f2b65e;
+  margin-top: 22px;
+}
+.stress-score span {
+  font-size: 14px;
+  color: #9aafa3;
+}
+.medium-risk {
+  color: #f2b65e;
+  font-size: 10px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.field-stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #315343;
+  font-size: 12px;
+}
+.field-stat span,
+.farm-overview p {
+  color: #a9bdb1;
+}
+.stress-alert {
+  background: #573a28;
+  border-radius: 10px;
+  padding: 13px;
+  margin-top: 18px;
+  color: #ffd39a;
+  font-size: 12px;
+}
+.stress-alert p {
+  margin-top: 7px;
+  line-height: 1.5;
+}
+.field-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+.field-actions button {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #70b991;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+.field-actions button:last-child {
+  background: #347b56;
+}
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.panel-heading span {
+  font-size: 10px;
+  color: #70b991;
+}
+.farm-overview h3 {
+  margin: 22px 0 12px;
+  font-size: 13px;
+}
+.farm-overview > p {
+  font-size: 11px;
+  margin: 10px 0;
+}
+.overview-stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #315343;
+}
+.overview-stat strong {
+  color: #80cba0;
+}
+.overview-stat span {
+  color: #a9bdb1;
+  font-size: 12px;
+}
+.farm-note {
+  margin-top: 15px;
+  padding: 12px;
+  background: #254a38;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.ai-insights {
+  margin-top: 20px;
+}
+.ai-insights h2 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+.ai-insights > p:not(.farm-eyebrow) {
+  color: #a9bdb1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.ai-insights span {
+  display: inline-block;
+  margin-top: 14px;
+  color: #f2b65e;
+  font-size: 10px;
+  font-weight: 700;
+}
+@media (max-width: 1100px) {
+  .farm-content {
+    grid-template-columns: 1fr 1fr;
+  }
+  .farm-overview {
+    grid-column: span 2;
+  }
+}
+@media (max-width: 700px) {
+  .farm-summary {
+    grid-template-columns: 1fr 1fr;
+  }
+  .farm-content {
+    grid-template-columns: 1fr;
+  }
+  .farm-overview {
+    grid-column: auto;
+  }
+  .farm-header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+}
+.action-status {
+  margin-top: 12px;
+  padding: 10px;
+  background: #254a38;
+  color: #80cba0;
+  border-radius: 8px;
+  font-size: 12px;
+  text-align: center;
+}
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 16px;
+  color: #b5c9bc;
+  font-size: 11px;
+}
+.map-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.map-legend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.legend-green {
+  background: #37a069;
+}
+.legend-yellow {
+  background: #f5b432;
+}
+.legend-red {
+  background: #e63737;
+}
+.map-disclaimer {
+  margin-top: 12px;
+  color: #91a99a;
+  font-size: 10px;
+  line-height: 1.5;
+}
