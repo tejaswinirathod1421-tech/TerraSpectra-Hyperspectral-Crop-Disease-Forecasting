@@ -4,7 +4,6 @@
   gap: 24px;
   margin-top: 24px;
 }
-
 .forecast-card,
 .insight-card {
   background: #fff;
@@ -12,31 +11,26 @@
   border-radius: 22px;
   padding: 28px;
 }
-
 .risk-row {
   display: flex;
   justify-content: space-between;
   margin-top: 24px;
 }
-
 .risk-caption {
   font-size: 10px;
   letter-spacing: 1.5px;
   color: #718178;
 }
-
 .risk-row h2 {
   margin-top: 6px;
   font-size: 28px;
   color: #8b5f38;
 }
-
 .risk-score {
   font-size: 34px;
   font-weight: 700;
   color: #183b2d;
 }
-
 .risk-bar {
   height: 8px;
   margin-top: 22px;
@@ -44,13 +38,11 @@
   border-radius: 20px;
   overflow: hidden;
 }
-
 .risk-progress {
   width: 94.7%;
   height: 100%;
   background: #8b5f38;
 }
-
 .forecast-text,
 .insight-card p {
   margin-top: 20px;
@@ -58,12 +50,10 @@
   line-height: 1.6;
   font-size: 13px;
 }
-
 .insight-card h2 {
   margin-top: 12px;
   color: #183b2d;
 }
-
 .insight-tag {
   display: inline-block;
   margin-top: 24px;
@@ -74,7 +64,6 @@
   font-size: 10px;
   font-weight: 700;
 }
-
 @media (max-width: 800px) {
   .forecast-grid {
     grid-template-columns: 1fr;
