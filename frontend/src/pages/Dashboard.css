@@ -199,33 +199,9 @@
   font-size: 12px;
   text-align: center;
 }
-.map-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 16px;
-  color: #b5c9bc;
-  font-size: 11px;
-}
-.map-legend span {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-.map-legend i {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  display: inline-block;
-}
-.legend-green {
-  background: #37a069;
-}
-.legend-yellow {
-  background: #f5b432;
-}
-.legend-red {
-  background: #e63737;
+/* Hyperspectral Field Map */
+.field-map-panel {
+  overflow: hidden;
 }
 .map-disclaimer {
   margin-top: 12px;

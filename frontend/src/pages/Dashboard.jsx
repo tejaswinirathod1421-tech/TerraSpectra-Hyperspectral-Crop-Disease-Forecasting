@@ -27,10 +27,10 @@ function Dashboard() {
 
       <section className="farm-content">
         <aside className="field-details">
-          <p className="farm-eyebrow">SELECTED FIELD</p>
-          <h2>Plot 3 – Tomato</h2>
-          <div className="stress-score">N/A</div>
-          <p className="medium-risk">MODEL VALIDATION PENDING</p>
+          <p className="farm-eyebrow">SELECTED SAMPLE</p>
+          <h2>Sample 1855 – Tomato</h2>
+          <div className="stress-score">204</div>
+           <p className="medium-risk">HYPERSPECTRAL BANDS</p>
           <div className="stress-alert">
              <strong>Hyperspectral Data Limitation</strong>
 <p>
@@ -58,44 +58,44 @@ function Dashboard() {
               <p className="farm-eyebrow">GEOSPATIAL INTELLIGENCE</p>
               <h2>Field Map</h2>
             </div>
-             <span>6 DEMO TOMATO PLOTS</span>
+              <span>HYPERSPECTRAL VISUALIZATION</span>
           </div>
           <GISMap />
-          <div className="map-legend">
-          <span><i className="legend-green"></i> Demo zone – low risk</span>
-          <span><i className="legend-yellow"></i> Demo zone – moderate risk</span>
-          <span><i className="legend-red"></i> Demo alert zone</span>
-          </div>
+           <p className="map-disclaimer">
+               Spectral deviation visualization · Not GPS-aligned or a validated disease prediction.
+           </p>
           <p className="map-disclaimer">
              Demonstration visualization · Plot colors are illustrative,
              not validated disease predictions.
           </p>
         </section>
+         <aside className="farm-overview">
+  <p className="farm-eyebrow">RESEARCH OVERVIEW</p>
 
-        <aside className="farm-overview">
-          <p className="farm-eyebrow">FARM OVERVIEW</p>
-           <h2>Tomato Research Fields</h2>
-           <p>Latvia · Research Dataset</p>
-          <div className="overview-stat">
-            <strong>6</strong><span>Demo tomato plots</span>
-          </div>
-          <div className="overview-stat">
-            <strong>112.5 ha</strong><span>Total area</span>
-          </div>
-          <div className="farm-note">
-            Soil moisture is slightly below optimal. Crop growth is stable.
-          </div>
-          <h3>Scheduled Activities</h3>
-          <p>08:00 AM · Irrigation</p>
-          <p>10:30 AM · Pesticide application</p>
-          <p>02:00 PM · Soil analysis</p>
-          <h3>Dataset Information</h3>
-          <p>Crop · Tomato</p>
-          <p>Disease focus · Alternaria protenta</p>
-          <p>HS samples · 3</p>
-          <p>Spectral bands · 204</p>
-          <p>RGB observations · 1,000</p>
-        </aside>
+  <h2>Tomato Hyperspectral Study</h2>
+  <p>Latvia · Research Dataset</p>
+
+  <div className="overview-stat">
+    <strong>1,000</strong>
+    <span>RGB observations</span>
+  </div>
+
+  <div className="overview-stat">
+    <strong>204</strong>
+    <span>Spectral bands</span>
+  </div>
+
+  <div className="overview-stat">
+    <strong>3</strong>
+    <span>Hyperspectral samples</span>
+  </div>
+
+  <h3>Dataset Information</h3>
+  <p>Crop · Tomato</p>
+  <p>Research focus · Alternaria protenta</p>
+  <p>Plant groups · Inoculated and control</p>
+  <p>Unique plants · 13</p>
+</aside>
       </section>
 
       <section className="ai-insights">
